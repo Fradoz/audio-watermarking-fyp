@@ -58,6 +58,17 @@ st.markdown(f"""
   }}
   .st-key-theme_switch label p {{ font-size: 15px; font-weight: 800; color: {NAVY}; margin: 0; white-space: nowrap; }}
   .st-key-theme_switch:hover {{ box-shadow: 0 6px 18px rgba(30,95,208,.30); }}
+  .st-key-protect_switch {{
+    background: rgba(255,255,255,.07); border: 1.5px solid rgba(160,200,255,.28); border-radius: 999px;
+    padding: 8px 14px 8px 14px; margin: 4px 0 2px; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+    transition: box-shadow .25s ease, border-color .25s ease, background .25s ease;
+  }}
+  .st-key-protect_switch label p {{ font-size: 16px; font-weight: 800; color: #FFFFFF !important; margin: 0; white-space: nowrap; }}
+  .st-key-protect_switch:hover {{ border-color: rgba(140,200,255,.6); }}
+  .st-key-protect_switch:has(input:checked) {{
+    background: linear-gradient(90deg, rgba(34,211,238,.20), rgba(30,95,208,.30));
+    border-color: #22D3EE; box-shadow: 0 0 0 3px rgba(34,211,238,.18), 0 6px 18px rgba(34,211,238,.28);
+  }}
   [data-testid="stMainBlockContainer"] {{ padding-top: 2.2rem; }}
   h1, h2, h3 {{ color: {NAVY}; letter-spacing: -0.01em; }}
   h2, h3 {{ font-weight: 700; }}
@@ -663,12 +674,13 @@ st.sidebar.caption(f"Device: {device} · Bits: {cfg.NUM_BITS}")
 st.sidebar.caption(f"🔑 Secret key ID: {meta['key_id']}")
 
 st.sidebar.divider()
-PROTECTED = st.sidebar.toggle(
-    "🛡️ Protected mode", key="protected_mode",
-    help="Scrambles the Owner ID differently in every second under the secret key, so the watermark "
-         "cannot be removed by averaging its repeating seconds. The Owner ID is 12 bits (0–4095) instead "
-         "of 16, and 3-second clips report a watermark without an ID. Applies to Embed and Detect / Verify; "
-         "a file must be read in the same mode it was embedded in.")
+with st.sidebar.container(key="protect_switch"):
+    PROTECTED = st.toggle(
+        "🛡️ Protected mode", key="protected_mode",
+        help="Scrambles the Owner ID differently in every second under the secret key, so the watermark "
+             "cannot be removed by averaging its repeating seconds. The Owner ID is 12 bits (0–4095) instead "
+             "of 16, and 3-second clips report a watermark without an ID. Applies to Embed and Detect / Verify; "
+             "a file must be read in the same mode it was embedded in.")
 active = get_protected() if PROTECTED else system      # detector/embedder used by Embed and Detect / Verify
 ID_BITS = active.id_bits if PROTECTED else cfg.NUM_BITS
 MAX_ID = 2 ** ID_BITS - 1
