@@ -1,0 +1,39 @@
+﻿model: epoch 12 | key id: 6c596dad | test songs: 150
+
+  10/150 songs done (4.8 min)
+  20/150 songs done (9.5 min)
+  30/150 songs done (14.7 min)
+  40/150 songs done (19.5 min)
+  50/150 songs done (24.3 min)
+  60/150 songs done (29.7 min)
+  70/150 songs done (34.8 min)
+  80/150 songs done (39.8 min)
+  90/150 songs done (44.7 min)
+  100/150 songs done (50.0 min)
+  110/150 songs done (54.9 min)
+  120/150 songs done (59.8 min)
+  130/150 songs done (64.1 min)
+  140/150 songs done (67.0 min)
+  150/150 songs done (70.0 min)
+
+songs: 150
+right_key_exact                 150/150
+clean_false_alarm                 0/150
+wrong_key_found                   0/150
+wrong_key_exact                   0/150
+wrong_key_clean_false_alarm       0/150
+
+overwrite                   owner ID  attacker ID  other ID  nothing
+old public carriers, 1x            0            0       150        0
+old public carriers, 2x            0          150         0        0
+old public carriers, 3x            0          150         0        0
+secret key, 1x                   150            0         0        0
+secret key, 2x                   150            0         0        0
+secret key, 3x                   150            0         0        0
+
+speed change    detected  exact ID
+        0.05%         0         0
+        0.10%         0         0
+        1.00%         0         0
+
+saved results/key_test.json

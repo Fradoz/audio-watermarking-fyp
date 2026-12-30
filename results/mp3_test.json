@@ -1,0 +1,48 @@
+{
+  "model_epoch": 12,
+  "mean_snr_db": 28.7216,
+  "summary": {
+    "wav (no codec)": {
+      "songs": 150,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "mean_bit_errors_when_found": 0.0,
+      "clean_false_alarm_rate": 0.0
+    },
+    "mp3 320 kbps": {
+      "songs": 150,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "mean_bit_errors_when_found": 0.0,
+      "clean_false_alarm_rate": 0.0
+    },
+    "mp3 192 kbps": {
+      "songs": 150,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "mean_bit_errors_when_found": 0.0,
+      "clean_false_alarm_rate": 0.0
+    },
+    "mp3 128 kbps": {
+      "songs": 150,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "mean_bit_errors_when_found": 0.0,
+      "clean_false_alarm_rate": 0.0
+    },
+    "mp3 64 kbps": {
+      "songs": 150,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "mean_bit_errors_when_found": 0.0,
+      "clean_false_alarm_rate": 0.0
+    },
+    "aac 128 kbps": {
+      "songs": 150,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "mean_bit_errors_when_found": 0.0,
+      "clean_false_alarm_rate": 0.0
+    }
+  }
+}

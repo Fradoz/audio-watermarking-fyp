@@ -1,0 +1,144 @@
+{
+ "p4": {
+  "no attack": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "mp3 128 kbps": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "mp3 64 kbps": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "trim start": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.97
+  },
+  "10 s excerpt": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "5 s excerpt": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "3 s excerpt": {
+   "n": 20,
+   "exact": 15,
+   "wrong": 4,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "speed 1%": {
+   "n": 20,
+   "exact": 19,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "speed 5%": {
+   "n": 20,
+   "exact": 19,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "speed 10%": {
+   "n": 20,
+   "exact": 19,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 20,
+   "snr": 28.97
+  },
+  "speed 2% + 10 s excerpt": {
+   "n": 20,
+   "exact": 7,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 13,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.97
+  },
+  "averaging x0.5": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.97
+  },
+  "averaging x1": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.97
+  },
+  "averaging x2": {
+   "n": 20,
+   "exact": 20,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.97
+  }
+ }
+}

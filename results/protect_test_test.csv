@@ -1,0 +1,841 @@
+file,mode,scenario,owner,snr_db,detected,exact_id,wrong_id,no_id,clean_false_alarm,presence,margin_z,pilot_errors,raw_id_ok,clean_margin_z,clean_detected,seconds
+gtzan_jazz_jazz.00051.wav,v3,no attack,56226,30.28,True,True,False,False,False,0.9982607960700989,,,,,False,3.34
+gtzan_jazz_jazz.00051.wav,v3,mp3 128 kbps,56226,30.28,True,True,False,False,False,0.9982296228408813,,,,,False,1.73
+gtzan_jazz_jazz.00051.wav,v3,mp3 64 kbps,56226,30.28,True,True,False,False,False,0.9983019232749939,,,,,False,1.7
+gtzan_jazz_jazz.00051.wav,v3,trim start,56226,30.28,True,True,False,False,,0.9982008337974548,,,,,,2.74
+gtzan_jazz_jazz.00051.wav,v3,10 s excerpt,56226,30.28,True,True,False,False,False,0.9999997615814209,,,,,False,0.49
+gtzan_jazz_jazz.00051.wav,v3,5 s excerpt,56226,30.28,True,True,False,False,False,0.9999145269393921,,,,,False,0.27
+gtzan_jazz_jazz.00051.wav,v3,3 s excerpt,56226,30.28,True,True,False,False,False,1.0,,,,,False,0.14
+gtzan_jazz_jazz.00051.wav,v3,speed 1%,56226,30.28,True,True,False,False,False,0.9993129372596741,,,,,False,13.73
+gtzan_jazz_jazz.00051.wav,v3,speed 5%,56226,30.28,True,True,False,False,False,0.9993945956230164,,,,,False,15.51
+gtzan_jazz_jazz.00051.wav,v3,speed 10%,56226,30.28,True,True,False,False,False,0.9955167174339294,,,,,False,24.79
+gtzan_jazz_jazz.00051.wav,v3,speed 2% + 10 s excerpt,56226,30.28,True,True,False,False,,0.9999499917030334,,,,,,5.41
+gtzan_jazz_jazz.00051.wav,v3,averaging x0.5,56226,30.28,True,True,False,False,,0.9082686305046082,,,,,,2.3
+gtzan_jazz_jazz.00051.wav,v3,averaging x1,56226,30.28,False,False,False,False,,0.00519586494192481,,,,,,12.85
+gtzan_jazz_jazz.00051.wav,v3,averaging x2,56226,30.28,True,False,True,False,,0.9893056750297546,,,,,,1.89
+gtzan_jazz_jazz.00051.wav,p4,no attack,3514,30.43,True,True,False,False,False,0.9953067302703857,25.12708794797611,0,True,,False,1.89
+gtzan_jazz_jazz.00051.wav,p4,mp3 128 kbps,3514,30.43,True,True,False,False,False,0.9953349828720093,25.148692172432142,0,True,,False,2.28
+gtzan_jazz_jazz.00051.wav,p4,mp3 64 kbps,3514,30.43,True,True,False,False,False,0.9939163327217102,25.25434372656546,0,True,,False,1.97
+gtzan_jazz_jazz.00051.wav,p4,trim start,3514,30.43,True,True,False,False,,0.995144784450531,24.884417783657096,0,True,,,3.21
+gtzan_jazz_jazz.00051.wav,p4,10 s excerpt,3514,30.43,True,True,False,False,False,0.9999997615814209,12.309030795818549,0,True,,False,0.5
+gtzan_jazz_jazz.00051.wav,p4,5 s excerpt,3514,30.43,True,True,False,False,False,0.989736020565033,6.473289897227093,0,True,,False,0.26
+gtzan_jazz_jazz.00051.wav,p4,3 s excerpt,3514,30.43,True,False,False,True,False,1.0,3.2461766110628374,0,True,,False,0.15
+gtzan_jazz_jazz.00051.wav,p4,speed 1%,3514,30.43,True,True,False,False,False,0.9915078282356262,24.878752434155352,0,True,,False,40.87
+gtzan_jazz_jazz.00051.wav,p4,speed 5%,3514,30.43,True,True,False,False,False,0.9927283525466919,24.782841574933336,0,True,,False,39.74
+gtzan_jazz_jazz.00051.wav,p4,speed 10%,3514,30.43,True,True,False,False,False,0.9946637749671936,25.115354114908055,0,True,,False,47.26
+gtzan_jazz_jazz.00051.wav,p4,speed 2% + 10 s excerpt,3514,30.43,True,True,False,False,,0.9954496026039124,11.556677560176945,0,True,,,12.06
+gtzan_jazz_jazz.00051.wav,p4,averaging x0.5,3514,30.43,True,True,False,False,,0.9809920787811279,25.615500067507256,0,True,,,1.97
+gtzan_jazz_jazz.00051.wav,p4,averaging x1,3514,30.43,True,True,False,False,,0.9729787111282349,25.35269408459236,3,True,,,2.08
+gtzan_jazz_jazz.00051.wav,p4,averaging x2,3514,30.43,True,True,False,False,,0.9989945888519287,23.662830281869404,4,True,,,2.13
+gtzan_rock_rock.00074.wav,v3,no attack,7684,29.02,True,True,False,False,False,0.9992464780807495,,,,,False,3.24
+gtzan_rock_rock.00074.wav,v3,mp3 128 kbps,7684,29.02,True,True,False,False,False,0.9992579221725464,,,,,False,1.77
+gtzan_rock_rock.00074.wav,v3,mp3 64 kbps,7684,29.02,True,True,False,False,False,0.9991044402122498,,,,,False,1.78
+gtzan_rock_rock.00074.wav,v3,trim start,7684,29.02,True,True,False,False,,0.9992205500602722,,,,,,2.74
+gtzan_rock_rock.00074.wav,v3,10 s excerpt,7684,29.02,True,True,False,False,False,0.9999611973762512,,,,,False,0.37
+gtzan_rock_rock.00074.wav,v3,5 s excerpt,7684,29.02,True,True,False,False,False,0.9998229742050171,,,,,False,0.28
+gtzan_rock_rock.00074.wav,v3,3 s excerpt,7684,29.02,True,True,False,False,False,0.9998977184295654,,,,,False,0.13
+gtzan_rock_rock.00074.wav,v3,speed 1%,7684,29.02,True,True,False,False,False,0.9883915185928345,,,,,False,16.02
+gtzan_rock_rock.00074.wav,v3,speed 5%,7684,29.02,True,True,False,False,False,0.9982408881187439,,,,,False,17.04
+gtzan_rock_rock.00074.wav,v3,speed 10%,7684,29.02,True,True,False,False,False,0.9993336200714111,,,,,False,24.73
+gtzan_rock_rock.00074.wav,v3,speed 2% + 10 s excerpt,7684,29.02,True,True,False,False,,0.9998471736907959,,,,,,5.28
+gtzan_rock_rock.00074.wav,v3,averaging x0.5,7684,29.02,True,True,False,False,,0.6382593512535095,,,,,,1.96
+gtzan_rock_rock.00074.wav,v3,averaging x1,7684,29.02,False,False,False,False,,0.020368194207549095,,,,,,14.26
+gtzan_rock_rock.00074.wav,v3,averaging x2,7684,29.02,True,False,True,False,,0.9979854226112366,,,,,,1.7
+gtzan_rock_rock.00074.wav,p4,no attack,480,28.96,True,True,False,False,False,0.9999296069145203,24.44238137888781,0,True,,False,2.02
+gtzan_rock_rock.00074.wav,p4,mp3 128 kbps,480,28.96,True,True,False,False,False,0.999930202960968,24.41620658781682,0,True,,False,2.35
+gtzan_rock_rock.00074.wav,p4,mp3 64 kbps,480,28.96,True,True,False,False,False,0.9999217391014099,24.487451736406285,0,True,,False,1.94
+gtzan_rock_rock.00074.wav,p4,trim start,480,28.96,True,True,False,False,,0.9999271035194397,24.265281582270973,0,True,,,2.97
+gtzan_rock_rock.00074.wav,p4,10 s excerpt,480,28.96,True,True,False,False,False,0.9999145865440369,11.854946176540931,0,True,,False,0.5
+gtzan_rock_rock.00074.wav,p4,5 s excerpt,480,28.96,True,True,False,False,False,0.9998492002487183,6.141798814023672,0,True,,False,0.27
+gtzan_rock_rock.00074.wav,p4,3 s excerpt,480,28.96,True,False,False,True,False,0.9999704957008362,2.756206229274349,0,True,,False,0.16
+gtzan_rock_rock.00074.wav,p4,speed 1%,480,28.96,True,True,False,False,False,0.9995025396347046,23.550593650597904,0,True,,False,37.9
+gtzan_rock_rock.00074.wav,p4,speed 5%,480,28.96,True,True,False,False,False,0.9995337128639221,24.163808470068822,0,True,,False,39.9
+gtzan_rock_rock.00074.wav,p4,speed 10%,480,28.96,True,True,False,False,False,0.9999275207519531,24.573795013139275,0,True,,False,38.63
+gtzan_rock_rock.00074.wav,p4,speed 2% + 10 s excerpt,480,28.96,True,True,False,False,,0.9986515045166016,11.039800442153538,0,True,,,13.17
+gtzan_rock_rock.00074.wav,p4,averaging x0.5,480,28.96,True,True,False,False,,0.9996364712715149,24.52624414825796,0,True,,,1.97
+gtzan_rock_rock.00074.wav,p4,averaging x1,480,28.96,True,True,False,False,,0.9989769458770752,24.32471562337777,3,True,,,1.94
+gtzan_rock_rock.00074.wav,p4,averaging x2,480,28.96,True,True,False,False,,0.999858558177948,22.981973197554694,4,True,,,2.11
+gtzan_pop_pop.00062.wav,v3,no attack,55214,30.37,True,True,False,False,False,0.9997075200080872,,,,,False,3.85
+gtzan_pop_pop.00062.wav,v3,mp3 128 kbps,55214,30.37,True,True,False,False,False,0.9997525811195374,,,,,False,2.46
+gtzan_pop_pop.00062.wav,v3,mp3 64 kbps,55214,30.37,True,True,False,False,False,0.9997246861457825,,,,,False,2.98
+gtzan_pop_pop.00062.wav,v3,trim start,55214,30.37,True,True,False,False,,0.9997010827064514,,,,,,1.85
+gtzan_pop_pop.00062.wav,v3,10 s excerpt,55214,30.37,True,True,False,False,False,0.999797523021698,,,,,False,0.46
+gtzan_pop_pop.00062.wav,v3,5 s excerpt,55214,30.37,True,True,False,False,False,0.9988932013511658,,,,,False,0.21
+gtzan_pop_pop.00062.wav,v3,3 s excerpt,55214,30.37,True,True,False,False,False,0.99921715259552,,,,,False,0.18
+gtzan_pop_pop.00062.wav,v3,speed 1%,55214,30.37,True,True,False,False,False,0.9990507960319519,,,,,False,19.99
+gtzan_pop_pop.00062.wav,v3,speed 5%,55214,30.37,True,True,False,False,False,0.9995363354682922,,,,,False,23.51
+gtzan_pop_pop.00062.wav,v3,speed 10%,55214,30.37,True,True,False,False,False,0.9995136260986328,,,,,False,24.24
+gtzan_pop_pop.00062.wav,v3,speed 2% + 10 s excerpt,55214,30.37,True,True,False,False,,0.9996992945671082,,,,,,3.21
+gtzan_pop_pop.00062.wav,v3,averaging x0.5,55214,30.37,False,False,False,False,,0.42393943667411804,,,,,,18.26
+gtzan_pop_pop.00062.wav,v3,averaging x1,55214,30.37,False,False,False,False,,0.016261110082268715,,,,,,18.41
+gtzan_pop_pop.00062.wav,v3,averaging x2,55214,30.37,True,False,True,False,,0.9979878067970276,,,,,,3.76
+gtzan_pop_pop.00062.wav,p4,no attack,3450,30.33,True,True,False,False,False,0.999744176864624,24.04822017680273,0,True,,False,3.44
+gtzan_pop_pop.00062.wav,p4,mp3 128 kbps,3450,30.33,True,True,False,False,False,0.9997793436050415,24.036871665318486,0,True,,False,3.26
+gtzan_pop_pop.00062.wav,p4,mp3 64 kbps,3450,30.33,True,True,False,False,False,0.9997469782829285,23.706281852233595,0,True,,False,3.07
+gtzan_pop_pop.00062.wav,p4,trim start,3450,30.33,True,True,False,False,,0.9997369050979614,23.290646040529044,0,True,,,1.99
+gtzan_pop_pop.00062.wav,p4,10 s excerpt,3450,30.33,True,True,False,False,False,0.9997110366821289,11.585655994374772,0,True,,False,0.45
+gtzan_pop_pop.00062.wav,p4,5 s excerpt,3450,30.33,True,True,False,False,False,0.9995142221450806,6.09913212883107,0,True,,False,0.29
+gtzan_pop_pop.00062.wav,p4,3 s excerpt,3450,30.33,True,False,False,True,False,0.9997876286506653,3.0737151804668397,0,True,,False,0.12
+gtzan_pop_pop.00062.wav,p4,speed 1%,3450,30.33,True,True,False,False,False,0.9992912411689758,23.64190356294174,0,True,,False,37.98
+gtzan_pop_pop.00062.wav,p4,speed 5%,3450,30.33,True,True,False,False,False,0.9996898770332336,23.887481707145923,0,True,,False,37.71
+gtzan_pop_pop.00062.wav,p4,speed 10%,3450,30.33,True,True,False,False,False,0.9996851682662964,23.915951826832565,0,True,,False,56.6
+gtzan_pop_pop.00062.wav,p4,speed 2% + 10 s excerpt,3450,30.33,False,False,False,False,,0.015343649312853813,,,,,,11.97
+gtzan_pop_pop.00062.wav,p4,averaging x0.5,3450,30.33,True,True,False,False,,0.9970285892486572,24.113157898483273,0,True,,,3.02
+gtzan_pop_pop.00062.wav,p4,averaging x1,3450,30.33,True,True,False,False,,0.9880501627922058,23.48952972128753,3,True,,,2.87
+gtzan_pop_pop.00062.wav,p4,averaging x2,3450,30.33,True,True,False,False,,0.9979814887046814,21.94721060167428,4,True,,,2.77
+gtzan_country_country.00052.wav,v3,no attack,65187,30.66,True,True,False,False,False,0.9999867677688599,,,,,False,1.91
+gtzan_country_country.00052.wav,v3,mp3 128 kbps,65187,30.66,True,True,False,False,False,0.9999868273735046,,,,,False,1.85
+gtzan_country_country.00052.wav,v3,mp3 64 kbps,65187,30.66,True,True,False,False,False,0.9999862909317017,,,,,False,1.86
+gtzan_country_country.00052.wav,v3,trim start,65187,30.66,True,True,False,False,,0.9999862909317017,,,,,,2.11
+gtzan_country_country.00052.wav,v3,10 s excerpt,65187,30.66,True,True,False,False,False,0.9999581575393677,,,,,False,0.44
+gtzan_country_country.00052.wav,v3,5 s excerpt,65187,30.66,True,True,False,False,False,1.0,,,,,False,0.2
+gtzan_country_country.00052.wav,v3,3 s excerpt,65187,30.66,True,True,False,False,False,0.9998503923416138,,,,,False,0.12
+gtzan_country_country.00052.wav,v3,speed 1%,65187,30.66,True,True,False,False,False,0.9999741315841675,,,,,False,13.95
+gtzan_country_country.00052.wav,v3,speed 5%,65187,30.66,True,True,False,False,False,0.9999638795852661,,,,,False,19.34
+gtzan_country_country.00052.wav,v3,speed 10%,65187,30.66,True,True,False,False,False,0.9999853372573853,,,,,False,15.67
+gtzan_country_country.00052.wav,v3,speed 2% + 10 s excerpt,65187,30.66,True,True,False,False,,1.0,,,,,,5.62
+gtzan_country_country.00052.wav,v3,averaging x0.5,65187,30.66,True,True,False,False,,0.9866284132003784,,,,,,2.1
+gtzan_country_country.00052.wav,v3,averaging x1,65187,30.66,False,False,False,False,,0.02120414562523365,,,,,,13.83
+gtzan_country_country.00052.wav,v3,averaging x2,65187,30.66,True,False,True,False,,0.9968328475952148,,,,,,2.03
+gtzan_country_country.00052.wav,p4,no attack,4074,30.6,True,True,False,False,False,0.9999871850013733,24.922397119926828,0,True,,False,2.09
+gtzan_country_country.00052.wav,p4,mp3 128 kbps,4074,30.6,True,True,False,False,False,0.9999871850013733,24.912107029626473,0,True,,False,2.02
+gtzan_country_country.00052.wav,p4,mp3 64 kbps,4074,30.6,True,True,False,False,False,0.9999860525131226,24.87799152946791,0,True,,False,2.03
+gtzan_country_country.00052.wav,p4,trim start,4074,30.6,True,True,False,False,,0.9999867081642151,24.929655380451333,0,True,,,2.01
+gtzan_country_country.00052.wav,p4,10 s excerpt,4074,30.6,True,True,False,False,False,0.9999606609344482,10.563913336372634,0,True,,False,0.7
+gtzan_country_country.00052.wav,p4,5 s excerpt,4074,30.6,True,True,False,False,False,1.0,6.613882382000659,0,True,,False,0.31
+gtzan_country_country.00052.wav,p4,3 s excerpt,4074,30.6,True,False,False,True,False,0.9998449683189392,2.77654987595599,0,True,,False,0.16
+gtzan_country_country.00052.wav,p4,speed 1%,4074,30.6,True,True,False,False,False,0.9999883770942688,24.68759514148923,0,True,,False,37.99
+gtzan_country_country.00052.wav,p4,speed 5%,4074,30.6,True,True,False,False,False,0.9999911189079285,25.107741350522353,0,True,,False,40.61
+gtzan_country_country.00052.wav,p4,speed 10%,4074,30.6,True,True,False,False,False,0.9999792575836182,25.089327702064246,0,True,,False,58.26
+gtzan_country_country.00052.wav,p4,speed 2% + 10 s excerpt,4074,30.6,True,True,False,False,,1.0,11.995094787955436,0,True,,,14.51
+gtzan_country_country.00052.wav,p4,averaging x0.5,4074,30.6,True,True,False,False,,0.999955952167511,24.550694590121118,0,True,,,2.06
+gtzan_country_country.00052.wav,p4,averaging x1,4074,30.6,True,True,False,False,,0.999873697757721,24.33006606430796,2,True,,,2.05
+gtzan_country_country.00052.wav,p4,averaging x2,4074,30.6,True,True,False,False,,0.9999374747276306,22.956907019246295,4,True,,,2.05
+gtzan_rock_rock.00092.wav,v3,no attack,55197,26.49,True,True,False,False,False,0.9813770651817322,,,,,False,1.72
+gtzan_rock_rock.00092.wav,v3,mp3 128 kbps,55197,26.49,True,True,False,False,False,0.9814938902854919,,,,,False,1.9
+gtzan_rock_rock.00092.wav,v3,mp3 64 kbps,55197,26.49,True,True,False,False,False,0.9757785201072693,,,,,False,1.67
+gtzan_rock_rock.00092.wav,v3,trim start,55197,26.49,True,True,False,False,,0.9807940721511841,,,,,,3.35
+gtzan_rock_rock.00092.wav,v3,10 s excerpt,55197,26.49,True,True,False,False,False,0.9496469497680664,,,,,False,0.5
+gtzan_rock_rock.00092.wav,v3,5 s excerpt,55197,26.49,True,True,False,False,False,0.9946615099906921,,,,,False,0.23
+gtzan_rock_rock.00092.wav,v3,3 s excerpt,55197,26.49,True,True,False,False,False,0.9994736909866333,,,,,False,0.15
+gtzan_rock_rock.00092.wav,v3,speed 1%,55197,26.49,True,True,False,False,False,0.9729758501052856,,,,,False,17.16
+gtzan_rock_rock.00092.wav,v3,speed 5%,55197,26.49,True,True,False,False,False,0.9409726858139038,,,,,False,18.81
+gtzan_rock_rock.00092.wav,v3,speed 10%,55197,26.49,True,True,False,False,False,0.8739339113235474,,,,,False,19.84
+gtzan_rock_rock.00092.wav,v3,speed 2% + 10 s excerpt,55197,26.49,False,False,False,False,,0.09202822297811508,,,,,,5.74
+gtzan_rock_rock.00092.wav,v3,averaging x0.5,55197,26.49,False,False,False,False,,0.39973658323287964,,,,,,14.15
+gtzan_rock_rock.00092.wav,v3,averaging x1,55197,26.49,False,False,False,False,,0.1342822164297104,,,,,,14.05
+gtzan_rock_rock.00092.wav,v3,averaging x2,55197,26.49,True,False,True,False,,0.980968713760376,,,,,,1.99
+gtzan_rock_rock.00092.wav,p4,no attack,3449,26.41,True,True,False,False,False,0.9800184369087219,21.995029633122197,0,True,,False,2.03
+gtzan_rock_rock.00092.wav,p4,mp3 128 kbps,3449,26.41,True,True,False,False,False,0.9804098010063171,21.94256746299337,0,True,,False,2.18
+gtzan_rock_rock.00092.wav,p4,mp3 64 kbps,3449,26.41,True,True,False,False,False,0.9769842624664307,21.919364333583673,0,True,,False,2.29
+gtzan_rock_rock.00092.wav,p4,trim start,3449,26.41,True,True,False,False,,0.979621946811676,21.278237046173462,0,True,,,3.05
+gtzan_rock_rock.00092.wav,p4,10 s excerpt,3449,26.41,True,True,False,False,False,0.953231155872345,9.966665281090647,0,True,,False,0.6
+gtzan_rock_rock.00092.wav,p4,5 s excerpt,3449,26.41,True,True,False,False,False,0.9674090147018433,5.268927788244216,0,True,,False,0.21
+gtzan_rock_rock.00092.wav,p4,3 s excerpt,3449,26.41,True,False,False,True,False,0.880456805229187,2.4940709280788864,0,False,,False,0.13
+gtzan_rock_rock.00092.wav,p4,speed 1%,3449,26.41,False,False,False,False,False,0.04875945299863815,,,,,False,40.7
+gtzan_rock_rock.00092.wav,p4,speed 5%,3449,26.41,False,False,False,False,False,0.055211130529642105,,,,,False,44.24
+gtzan_rock_rock.00092.wav,p4,speed 10%,3449,26.41,False,False,False,False,False,0.0734783485531807,,,,,False,49.77
+gtzan_rock_rock.00092.wav,p4,speed 2% + 10 s excerpt,3449,26.41,False,False,False,False,,0.09546996653079987,,,,,,12.28
+gtzan_rock_rock.00092.wav,p4,averaging x0.5,3449,26.41,True,True,False,False,,0.9325350522994995,21.889016250708618,0,True,,,2.11
+gtzan_rock_rock.00092.wav,p4,averaging x1,3449,26.41,True,True,False,False,,0.9075073003768921,21.53293328416554,2,True,,,2.12
+gtzan_rock_rock.00092.wav,p4,averaging x2,3449,26.41,True,True,False,False,,0.9672650694847107,20.515192447899565,4,True,,,2.11
+gtzan_country_country.00071.wav,v3,no attack,63322,28.86,True,True,False,False,False,0.9999471306800842,,,,,False,1.85
+gtzan_country_country.00071.wav,v3,mp3 128 kbps,63322,28.86,True,True,False,False,False,0.9999462366104126,,,,,False,2.29
+gtzan_country_country.00071.wav,v3,mp3 64 kbps,63322,28.86,True,True,False,False,False,0.9999218583106995,,,,,False,1.79
+gtzan_country_country.00071.wav,v3,trim start,63322,28.86,True,True,False,False,,0.9999452829360962,,,,,,2.08
+gtzan_country_country.00071.wav,v3,10 s excerpt,63322,28.86,True,True,False,False,False,0.9998388290405273,,,,,False,0.63
+gtzan_country_country.00071.wav,v3,5 s excerpt,63322,28.86,True,True,False,False,False,1.0,,,,,False,0.25
+gtzan_country_country.00071.wav,v3,3 s excerpt,63322,28.86,True,True,False,False,False,0.9993870258331299,,,,,False,0.14
+gtzan_country_country.00071.wav,v3,speed 1%,63322,28.86,True,True,False,False,False,0.9995524883270264,,,,,False,14.1
+gtzan_country_country.00071.wav,v3,speed 5%,63322,28.86,True,True,False,False,False,0.9996955394744873,,,,,False,16.98
+gtzan_country_country.00071.wav,v3,speed 10%,63322,28.86,True,True,False,False,False,0.9999475479125977,,,,,False,17.23
+gtzan_country_country.00071.wav,v3,speed 2% + 10 s excerpt,63322,28.86,True,True,False,False,,0.9987111687660217,,,,,,3.74
+gtzan_country_country.00071.wav,v3,averaging x0.5,63322,28.86,True,True,False,False,,0.8665364980697632,,,,,,1.75
+gtzan_country_country.00071.wav,v3,averaging x1,63322,28.86,False,False,False,False,,0.023636657744646072,,,,,,17.49
+gtzan_country_country.00071.wav,v3,averaging x2,63322,28.86,True,False,True,False,,0.9935457706451416,,,,,,1.95
+gtzan_country_country.00071.wav,p4,no attack,3957,28.78,True,True,False,False,False,0.999981164932251,24.130859378927873,0,True,,False,1.94
+gtzan_country_country.00071.wav,p4,mp3 128 kbps,3957,28.78,True,True,False,False,False,0.9999816417694092,24.154598483430156,0,True,,False,2.31
+gtzan_country_country.00071.wav,p4,mp3 64 kbps,3957,28.78,True,True,False,False,False,0.9999807476997375,24.116914498143164,0,True,,False,2.06
+gtzan_country_country.00071.wav,p4,trim start,3957,28.78,True,True,False,False,,0.9999804496765137,23.99044262486252,0,True,,,2.37
+gtzan_country_country.00071.wav,p4,10 s excerpt,3957,28.78,True,True,False,False,False,0.9999471306800842,11.117101450258891,0,True,,False,0.48
+gtzan_country_country.00071.wav,p4,5 s excerpt,3957,28.78,True,True,False,False,False,1.0,6.648771907999584,0,True,,False,0.29
+gtzan_country_country.00071.wav,p4,3 s excerpt,3957,28.78,True,False,False,True,False,0.999833345413208,2.838264147449576,0,True,,False,0.14
+gtzan_country_country.00071.wav,p4,speed 1%,3957,28.78,True,True,False,False,False,0.9996903538703918,24.09648466324883,0,True,,False,37.03
+gtzan_country_country.00071.wav,p4,speed 5%,3957,28.78,True,True,False,False,False,0.9998078942298889,24.07583001846834,0,True,,False,56.91
+gtzan_country_country.00071.wav,p4,speed 10%,3957,28.78,True,True,False,False,False,0.9999825954437256,24.09888546233971,0,True,,False,39.64
+gtzan_country_country.00071.wav,p4,speed 2% + 10 s excerpt,3957,28.78,False,False,False,False,,0.006521000526845455,,,,,,13.08
+gtzan_country_country.00071.wav,p4,averaging x0.5,3957,28.78,True,True,False,False,,0.9999433159828186,25.00965453137526,0,True,,,1.95
+gtzan_country_country.00071.wav,p4,averaging x1,3957,28.78,True,True,False,False,,0.9998713731765747,24.871394860635622,4,True,,,1.89
+gtzan_country_country.00071.wav,p4,averaging x2,3957,28.78,True,True,False,False,,0.9998869299888611,23.93244418890412,4,True,,,2.04
+gtzan_classical_classical.00046.wav,v3,no attack,45432,27.91,True,True,False,False,False,0.9968265891075134,,,,,False,3.17
+gtzan_classical_classical.00046.wav,v3,mp3 128 kbps,45432,27.91,True,True,False,False,False,0.9968277812004089,,,,,False,3.57
+gtzan_classical_classical.00046.wav,v3,mp3 64 kbps,45432,27.91,True,True,False,False,False,0.9963708519935608,,,,,False,3.34
+gtzan_classical_classical.00046.wav,v3,trim start,45432,27.91,True,True,False,False,,0.9967173933982849,,,,,,2.09
+gtzan_classical_classical.00046.wav,v3,10 s excerpt,45432,27.91,True,True,False,False,False,0.9963611960411072,,,,,False,0.43
+gtzan_classical_classical.00046.wav,v3,5 s excerpt,45432,27.91,True,True,False,False,False,0.9998339414596558,,,,,False,0.26
+gtzan_classical_classical.00046.wav,v3,3 s excerpt,45432,27.91,False,False,False,False,False,0.03418361023068428,,,,,False,0.17
+gtzan_classical_classical.00046.wav,v3,speed 1%,45432,27.91,True,True,False,False,False,0.9451321363449097,,,,,False,17.5
+gtzan_classical_classical.00046.wav,v3,speed 5%,45432,27.91,True,True,False,False,False,0.9971339702606201,,,,,False,15.59
+gtzan_classical_classical.00046.wav,v3,speed 10%,45432,27.91,True,True,False,False,False,0.944680392742157,,,,,False,17.75
+gtzan_classical_classical.00046.wav,v3,speed 2% + 10 s excerpt,45432,27.91,False,False,False,False,,0.01982012391090393,,,,,,4.28
+gtzan_classical_classical.00046.wav,v3,averaging x0.5,45432,27.91,False,False,False,False,,0.4177197217941284,,,,,,13.51
+gtzan_classical_classical.00046.wav,v3,averaging x1,45432,27.91,False,False,False,False,,0.11182752251625061,,,,,,12.67
+gtzan_classical_classical.00046.wav,v3,averaging x2,45432,27.91,True,False,True,False,,0.9366284012794495,,,,,,3.13
+gtzan_classical_classical.00046.wav,p4,no attack,2839,27.83,True,True,False,False,False,0.9955031275749207,22.581590264616683,0,True,,False,3.11
+gtzan_classical_classical.00046.wav,p4,mp3 128 kbps,2839,27.83,True,True,False,False,False,0.9954012036323547,22.483652691124213,0,True,,False,3.21
+gtzan_classical_classical.00046.wav,p4,mp3 64 kbps,2839,27.83,True,True,False,False,False,0.9960007071495056,22.435210409632955,0,True,,False,3.28
+gtzan_classical_classical.00046.wav,p4,trim start,2839,27.83,True,True,False,False,,0.9953511953353882,22.660747024742875,0,True,,,1.89
+gtzan_classical_classical.00046.wav,p4,10 s excerpt,2839,27.83,True,True,False,False,False,0.9966888427734375,10.704156756320536,0,True,,False,0.53
+gtzan_classical_classical.00046.wav,p4,5 s excerpt,2839,27.83,True,True,False,False,False,0.9918009042739868,5.40118019856465,0,True,,False,0.23
+gtzan_classical_classical.00046.wav,p4,3 s excerpt,2839,27.83,True,False,False,True,False,0.9999199509620667,3.115301272987052,0,True,,False,0.18
+gtzan_classical_classical.00046.wav,p4,speed 1%,2839,27.83,True,True,False,False,False,0.9635099172592163,22.47823456870343,0,True,,False,47.2
+gtzan_classical_classical.00046.wav,p4,speed 5%,2839,27.83,True,True,False,False,False,0.9598462581634521,21.288240318716248,0,True,,False,48.51
+gtzan_classical_classical.00046.wav,p4,speed 10%,2839,27.83,True,True,False,False,False,0.9634029269218445,22.433348504573136,0,True,,False,39.01
+gtzan_classical_classical.00046.wav,p4,speed 2% + 10 s excerpt,2839,27.83,False,False,False,False,,0.03379027917981148,,,,,,12.72
+gtzan_classical_classical.00046.wav,p4,averaging x0.5,2839,27.83,True,True,False,False,,0.9794504642486572,22.878943603335294,0,True,,,3.4
+gtzan_classical_classical.00046.wav,p4,averaging x1,2839,27.83,True,True,False,False,,0.9604807496070862,22.844490285494228,4,True,,,3.21
+gtzan_classical_classical.00046.wav,p4,averaging x2,2839,27.83,True,True,False,False,,0.9951456785202026,21.445515413585372,4,True,,,3.41
+gtzan_hiphop_hiphop.00069.wav,v3,no attack,4223,30.05,True,True,False,False,False,0.9999979138374329,,,,,False,1.89
+gtzan_hiphop_hiphop.00069.wav,v3,mp3 128 kbps,4223,30.05,True,True,False,False,False,0.9999979734420776,,,,,False,2.16
+gtzan_hiphop_hiphop.00069.wav,v3,mp3 64 kbps,4223,30.05,True,True,False,False,False,0.9999977946281433,,,,,False,1.87
+gtzan_hiphop_hiphop.00069.wav,v3,trim start,4223,30.05,True,True,False,False,,0.9999978542327881,,,,,,1.94
+gtzan_hiphop_hiphop.00069.wav,v3,10 s excerpt,4223,30.05,True,True,False,False,False,1.0,,,,,False,0.51
+gtzan_hiphop_hiphop.00069.wav,v3,5 s excerpt,4223,30.05,True,True,False,False,False,0.999986469745636,,,,,False,0.26
+gtzan_hiphop_hiphop.00069.wav,v3,3 s excerpt,4223,30.05,True,True,False,False,False,1.0,,,,,False,0.15
+gtzan_hiphop_hiphop.00069.wav,v3,speed 1%,4223,30.05,True,True,False,False,False,0.9999962449073792,,,,,False,17.9
+gtzan_hiphop_hiphop.00069.wav,v3,speed 5%,4223,30.05,True,True,False,False,False,0.9999935030937195,,,,,False,20.6
+gtzan_hiphop_hiphop.00069.wav,v3,speed 10%,4223,30.05,True,True,False,False,False,0.999998152256012,,,,,False,23.0
+gtzan_hiphop_hiphop.00069.wav,v3,speed 2% + 10 s excerpt,4223,30.05,True,True,False,False,,0.9999969005584717,,,,,,4.96
+gtzan_hiphop_hiphop.00069.wav,v3,averaging x0.5,4223,30.05,True,True,False,False,,0.80009925365448,,,,,,1.77
+gtzan_hiphop_hiphop.00069.wav,v3,averaging x1,4223,30.05,False,False,False,False,,0.010956947691738605,,,,,,12.19
+gtzan_hiphop_hiphop.00069.wav,v3,averaging x2,4223,30.05,True,False,True,False,,0.9999885559082031,,,,,,2.31
+gtzan_hiphop_hiphop.00069.wav,p4,no attack,263,30.08,True,True,False,False,False,0.9999962449073792,25.20302359915502,0,True,,False,1.99
+gtzan_hiphop_hiphop.00069.wav,p4,mp3 128 kbps,263,30.08,True,True,False,False,False,0.9999963641166687,25.099071482981056,0,True,,False,2.01
+gtzan_hiphop_hiphop.00069.wav,p4,mp3 64 kbps,263,30.08,True,True,False,False,False,0.9999950528144836,25.054654854590115,0,True,,False,1.88
+gtzan_hiphop_hiphop.00069.wav,p4,trim start,263,30.08,True,True,False,False,,0.9999960660934448,24.52256322070691,0,True,,,1.81
+gtzan_hiphop_hiphop.00069.wav,p4,10 s excerpt,263,30.08,True,True,False,False,False,0.9999993443489075,12.325173781032023,0,True,,False,0.68
+gtzan_hiphop_hiphop.00069.wav,p4,5 s excerpt,263,30.08,True,True,False,False,False,0.9999861717224121,6.593875485070818,0,True,,False,0.4
+gtzan_hiphop_hiphop.00069.wav,p4,3 s excerpt,263,30.08,True,False,False,True,False,0.9999997019767761,3.1157030579204594,0,True,,False,0.19
+gtzan_hiphop_hiphop.00069.wav,p4,speed 1%,263,30.08,True,True,False,False,False,0.9999939203262329,25.512421036408753,0,True,,False,45.8
+gtzan_hiphop_hiphop.00069.wav,p4,speed 5%,263,30.08,True,True,False,False,False,0.9999876618385315,25.371936877961815,0,True,,False,47.25
+gtzan_hiphop_hiphop.00069.wav,p4,speed 10%,263,30.08,True,True,False,False,False,0.9999961256980896,25.110637114576516,0,True,,False,50.58
+gtzan_hiphop_hiphop.00069.wav,p4,speed 2% + 10 s excerpt,263,30.08,True,True,False,False,,0.9999903440475464,12.434478505088206,0,True,,,12.86
+gtzan_hiphop_hiphop.00069.wav,p4,averaging x0.5,263,30.08,True,True,False,False,,0.9999666213989258,25.20829648732406,0,True,,,1.74
+gtzan_hiphop_hiphop.00069.wav,p4,averaging x1,263,30.08,True,True,False,False,,0.9997282028198242,24.966898090215505,4,True,,,2.22
+gtzan_hiphop_hiphop.00069.wav,p4,averaging x2,263,30.08,True,True,False,False,,0.9998299479484558,24.049082206992704,4,True,,,2.01
+gtzan_metal_metal.00058.wav,v3,no attack,58340,27.18,True,True,False,False,False,0.9920331835746765,,,,,False,1.91
+gtzan_metal_metal.00058.wav,v3,mp3 128 kbps,58340,27.18,True,True,False,False,False,0.991733193397522,,,,,False,2.19
+gtzan_metal_metal.00058.wav,v3,mp3 64 kbps,58340,27.18,True,True,False,False,False,0.9908187985420227,,,,,False,2.09
+gtzan_metal_metal.00058.wav,v3,trim start,58340,27.18,True,True,False,False,,0.9918324947357178,,,,,,1.98
+gtzan_metal_metal.00058.wav,v3,10 s excerpt,58340,27.18,True,True,False,False,False,0.9985623955726624,,,,,False,0.6
+gtzan_metal_metal.00058.wav,v3,5 s excerpt,58340,27.18,True,True,False,False,False,0.9997407793998718,,,,,False,0.25
+gtzan_metal_metal.00058.wav,v3,3 s excerpt,58340,27.18,False,False,False,False,False,0.01998230814933777,,,,,False,0.16
+gtzan_metal_metal.00058.wav,v3,speed 1%,58340,27.18,True,True,False,False,False,0.9750314354896545,,,,,False,20.11
+gtzan_metal_metal.00058.wav,v3,speed 5%,58340,27.18,True,True,False,False,False,0.9631308317184448,,,,,False,19.3
+gtzan_metal_metal.00058.wav,v3,speed 10%,58340,27.18,True,True,False,False,False,0.8390285968780518,,,,,False,20.66
+gtzan_metal_metal.00058.wav,v3,speed 2% + 10 s excerpt,58340,27.18,True,True,False,False,,0.9229777455329895,,,,,,7.06
+gtzan_metal_metal.00058.wav,v3,averaging x0.5,58340,27.18,False,False,False,False,,0.3489486575126648,,,,,,11.61
+gtzan_metal_metal.00058.wav,v3,averaging x1,58340,27.18,False,False,False,False,,0.04707012698054314,,,,,,13.13
+gtzan_metal_metal.00058.wav,v3,averaging x2,58340,27.18,True,False,True,False,,0.9867976903915405,,,,,,2.56
+gtzan_metal_metal.00058.wav,p4,no attack,3646,27.1,True,True,False,False,False,0.973006010055542,22.219689292632907,0,True,,False,2.07
+gtzan_metal_metal.00058.wav,p4,mp3 128 kbps,3646,27.1,True,True,False,False,False,0.9722712635993958,22.275456405513356,0,True,,False,2.2
+gtzan_metal_metal.00058.wav,p4,mp3 64 kbps,3646,27.1,True,True,False,False,False,0.9719542860984802,22.484942948629786,0,True,,False,1.99
+gtzan_metal_metal.00058.wav,p4,trim start,3646,27.1,True,True,False,False,,0.9721053838729858,22.227136833311135,0,True,,,2.33
+gtzan_metal_metal.00058.wav,p4,10 s excerpt,3646,27.1,True,True,False,False,False,0.9883068799972534,10.519738326339475,0,True,,False,0.47
+gtzan_metal_metal.00058.wav,p4,5 s excerpt,3646,27.1,True,True,False,False,False,0.9974879622459412,5.690518381066255,0,True,,False,0.24
+gtzan_metal_metal.00058.wav,p4,3 s excerpt,3646,27.1,False,False,False,False,False,0.04420291259884834,,,,,False,0.24
+gtzan_metal_metal.00058.wav,p4,speed 1%,3646,27.1,False,False,False,False,False,0.04547494277358055,,,,,False,45.37
+gtzan_metal_metal.00058.wav,p4,speed 5%,3646,27.1,False,False,False,False,False,0.030261972919106483,,,,,False,39.16
+gtzan_metal_metal.00058.wav,p4,speed 10%,3646,27.1,False,False,False,False,False,0.06839977949857712,,,,,False,45.16
+gtzan_metal_metal.00058.wav,p4,speed 2% + 10 s excerpt,3646,27.1,False,False,False,False,,0.05710482597351074,,,,,,13.22
+gtzan_metal_metal.00058.wav,p4,averaging x0.5,3646,27.1,True,True,False,False,,0.91641765832901,22.508027829974395,0,True,,,2.09
+gtzan_metal_metal.00058.wav,p4,averaging x1,3646,27.1,True,True,False,False,,0.8692474961280823,22.266165931886988,0,True,,,2.21
+gtzan_metal_metal.00058.wav,p4,averaging x2,3646,27.1,True,True,False,False,,0.9422101378440857,21.271347895630356,4,True,,,2.2
+gtzan_hiphop_hiphop.00005.wav,v3,no attack,23618,28.99,True,True,False,False,False,0.9996230006217957,,,,,False,3.34
+gtzan_hiphop_hiphop.00005.wav,v3,mp3 128 kbps,23618,28.99,True,True,False,False,False,0.9996230602264404,,,,,False,3.15
+gtzan_hiphop_hiphop.00005.wav,v3,mp3 64 kbps,23618,28.99,True,True,False,False,False,0.9996728301048279,,,,,False,3.25
+gtzan_hiphop_hiphop.00005.wav,v3,trim start,23618,28.99,True,True,False,False,,0.9996101260185242,,,,,,3.06
+gtzan_hiphop_hiphop.00005.wav,v3,10 s excerpt,23618,28.99,True,True,False,False,False,0.9990889430046082,,,,,False,0.54
+gtzan_hiphop_hiphop.00005.wav,v3,5 s excerpt,23618,28.99,True,True,False,False,False,0.999862551689148,,,,,False,0.23
+gtzan_hiphop_hiphop.00005.wav,v3,3 s excerpt,23618,28.99,True,True,False,False,False,0.9998517036437988,,,,,False,0.19
+gtzan_hiphop_hiphop.00005.wav,v3,speed 1%,23618,28.99,True,True,False,False,False,0.9983271956443787,,,,,False,18.14
+gtzan_hiphop_hiphop.00005.wav,v3,speed 5%,23618,28.99,True,True,False,False,False,0.9940908551216125,,,,,False,23.11
+gtzan_hiphop_hiphop.00005.wav,v3,speed 10%,23618,28.99,True,True,False,False,False,0.9962197542190552,,,,,False,14.42
+gtzan_hiphop_hiphop.00005.wav,v3,speed 2% + 10 s excerpt,23618,28.99,True,True,False,False,,0.9998877644538879,,,,,,4.94
+gtzan_hiphop_hiphop.00005.wav,v3,averaging x0.5,23618,28.99,False,False,False,False,,0.49960631132125854,,,,,,16.2
+gtzan_hiphop_hiphop.00005.wav,v3,averaging x1,23618,28.99,False,False,False,False,,0.01863175258040428,,,,,,15.14
+gtzan_hiphop_hiphop.00005.wav,v3,averaging x2,23618,28.99,True,False,True,False,,0.9984592199325562,,,,,,3.05
+gtzan_hiphop_hiphop.00005.wav,p4,no attack,1476,28.95,True,True,False,False,False,0.9997571706771851,24.43017237331701,0,True,,False,3.08
+gtzan_hiphop_hiphop.00005.wav,p4,mp3 128 kbps,1476,28.95,True,True,False,False,False,0.9997703433036804,24.334192178506783,0,True,,False,3.18
+gtzan_hiphop_hiphop.00005.wav,p4,mp3 64 kbps,1476,28.95,True,True,False,False,False,0.9997680187225342,24.476066942454306,0,True,,False,3.25
+gtzan_hiphop_hiphop.00005.wav,p4,trim start,1476,28.95,True,True,False,False,,0.9997520446777344,23.883226522076956,0,True,,,3.24
+gtzan_hiphop_hiphop.00005.wav,p4,10 s excerpt,1476,28.95,True,True,False,False,False,0.9997938871383667,11.438677634098601,0,True,,False,0.55
+gtzan_hiphop_hiphop.00005.wav,p4,5 s excerpt,1476,28.95,True,True,False,False,False,0.9985095262527466,5.4969110189977615,0,True,,False,0.31
+gtzan_hiphop_hiphop.00005.wav,p4,3 s excerpt,1476,28.95,True,False,False,True,False,0.999930202960968,3.2429697031232156,0,True,,False,0.19
+gtzan_hiphop_hiphop.00005.wav,p4,speed 1%,1476,28.95,True,True,False,False,False,0.9974784255027771,24.358591644687827,0,True,,False,45.92
+gtzan_hiphop_hiphop.00005.wav,p4,speed 5%,1476,28.95,True,True,False,False,False,0.9996340870857239,24.258188847507636,0,True,,False,50.16
+gtzan_hiphop_hiphop.00005.wav,p4,speed 10%,1476,28.95,True,True,False,False,False,0.9995942711830139,24.301404777145137,0,True,,False,38.4
+gtzan_hiphop_hiphop.00005.wav,p4,speed 2% + 10 s excerpt,1476,28.95,False,False,False,False,,0.006919096224009991,,,,,,10.2
+gtzan_hiphop_hiphop.00005.wav,p4,averaging x0.5,1476,28.95,True,True,False,False,,0.9987867474555969,24.32479001528971,0,True,,,3.12
+gtzan_hiphop_hiphop.00005.wav,p4,averaging x1,1476,28.95,True,True,False,False,,0.9972575902938843,23.916867569876853,3,True,,,3.33
+gtzan_hiphop_hiphop.00005.wav,p4,averaging x2,1476,28.95,True,True,False,False,,0.9996869564056396,22.2017262393246,4,True,,,2.97
+gtzan_jazz_jazz.00011.wav,v3,no attack,32372,28.44,True,True,False,False,False,0.9999580979347229,,,,,False,2.13
+gtzan_jazz_jazz.00011.wav,v3,mp3 128 kbps,32372,28.44,True,True,False,False,False,0.9999580979347229,,,,,False,2.04
+gtzan_jazz_jazz.00011.wav,v3,mp3 64 kbps,32372,28.44,True,True,False,False,False,0.9999591708183289,,,,,False,2.13
+gtzan_jazz_jazz.00011.wav,v3,trim start,32372,28.44,True,True,False,False,,0.9999606013298035,,,,,,2.8
+gtzan_jazz_jazz.00011.wav,v3,10 s excerpt,32372,28.44,True,True,False,False,False,0.9999966025352478,,,,,False,0.46
+gtzan_jazz_jazz.00011.wav,v3,5 s excerpt,32372,28.44,True,True,False,False,False,0.9998337030410767,,,,,False,0.21
+gtzan_jazz_jazz.00011.wav,v3,3 s excerpt,32372,28.44,True,True,False,False,False,0.9999968409538269,,,,,False,0.14
+gtzan_jazz_jazz.00011.wav,v3,speed 1%,32372,28.44,True,True,False,False,False,0.9996839165687561,,,,,False,16.18
+gtzan_jazz_jazz.00011.wav,v3,speed 5%,32372,28.44,True,True,False,False,False,0.9997748136520386,,,,,False,16.49
+gtzan_jazz_jazz.00011.wav,v3,speed 10%,32372,28.44,True,True,False,False,False,0.9999551773071289,,,,,False,18.73
+gtzan_jazz_jazz.00011.wav,v3,speed 2% + 10 s excerpt,32372,28.44,True,True,False,False,,0.9999243021011353,,,,,,5.27
+gtzan_jazz_jazz.00011.wav,v3,averaging x0.5,32372,28.44,True,True,False,False,,0.7412623167037964,,,,,,2.83
+gtzan_jazz_jazz.00011.wav,v3,averaging x1,32372,28.44,False,False,False,False,,0.015740206465125084,,,,,,17.78
+gtzan_jazz_jazz.00011.wav,v3,averaging x2,32372,28.44,True,False,True,False,,0.9923920035362244,,,,,,2.25
+gtzan_jazz_jazz.00011.wav,p4,no attack,2023,28.46,True,True,False,False,False,0.9985256791114807,25.318148078786383,0,True,,False,2.22
+gtzan_jazz_jazz.00011.wav,p4,mp3 128 kbps,2023,28.46,True,True,False,False,False,0.9984099268913269,25.26558293630879,0,True,,False,2.22
+gtzan_jazz_jazz.00011.wav,p4,mp3 64 kbps,2023,28.46,True,True,False,False,False,0.9986026883125305,25.098578627847413,0,True,,False,2.54
+gtzan_jazz_jazz.00011.wav,p4,trim start,2023,28.46,True,True,False,False,,0.9984791874885559,24.772281817805386,0,True,,,3.11
+gtzan_jazz_jazz.00011.wav,p4,10 s excerpt,2023,28.46,True,True,False,False,False,0.9999743700027466,11.760541933520633,0,True,,False,0.51
+gtzan_jazz_jazz.00011.wav,p4,5 s excerpt,2023,28.46,True,True,False,False,False,0.9871639013290405,6.370149465074966,0,True,,False,0.28
+gtzan_jazz_jazz.00011.wav,p4,3 s excerpt,2023,28.46,True,False,False,True,False,0.9999848008155823,3.03754911283787,0,True,,False,0.18
+gtzan_jazz_jazz.00011.wav,p4,speed 1%,2023,28.46,True,True,False,False,False,0.9869018793106079,24.326613475199693,0,True,,False,43.62
+gtzan_jazz_jazz.00011.wav,p4,speed 5%,2023,28.46,True,True,False,False,False,0.9894570708274841,24.332112341573417,0,True,,False,41.97
+gtzan_jazz_jazz.00011.wav,p4,speed 10%,2023,28.46,True,True,False,False,False,0.9989975690841675,25.124787377665662,0,True,,False,42.88
+gtzan_jazz_jazz.00011.wav,p4,speed 2% + 10 s excerpt,2023,28.46,False,False,False,False,,0.009599888697266579,,,,,,10.56
+gtzan_jazz_jazz.00011.wav,p4,averaging x0.5,2023,28.46,True,True,False,False,,0.9950473308563232,24.787018771801655,0,True,,,1.95
+gtzan_jazz_jazz.00011.wav,p4,averaging x1,2023,28.46,True,True,False,False,,0.993809163570404,24.381392789101834,3,True,,,1.73
+gtzan_jazz_jazz.00011.wav,p4,averaging x2,2023,28.46,True,True,False,False,,0.9993829131126404,23.78178461928,4,True,,,1.99
+gtzan_metal_metal.00071.wav,v3,no attack,48093,27.84,True,True,False,False,False,0.9852444529533386,,,,,False,3.09
+gtzan_metal_metal.00071.wav,v3,mp3 128 kbps,48093,27.84,True,True,False,False,False,0.985619843006134,,,,,False,3.04
+gtzan_metal_metal.00071.wav,v3,mp3 64 kbps,48093,27.84,True,True,False,False,False,0.9860743284225464,,,,,False,2.9
+gtzan_metal_metal.00071.wav,v3,trim start,48093,27.84,True,True,False,False,,0.9870815277099609,,,,,,2.84
+gtzan_metal_metal.00071.wav,v3,10 s excerpt,48093,27.84,True,True,False,False,False,0.9742571711540222,,,,,False,0.46
+gtzan_metal_metal.00071.wav,v3,5 s excerpt,48093,27.84,True,True,False,False,False,0.9896683692932129,,,,,False,0.23
+gtzan_metal_metal.00071.wav,v3,3 s excerpt,48093,27.84,True,True,False,False,False,0.9724210500717163,,,,,False,0.16
+gtzan_metal_metal.00071.wav,v3,speed 1%,48093,27.84,True,True,False,False,False,0.9637941122055054,,,,,False,23.82
+gtzan_metal_metal.00071.wav,v3,speed 5%,48093,27.84,True,True,False,False,False,0.9787338972091675,,,,,False,19.1
+gtzan_metal_metal.00071.wav,v3,speed 10%,48093,27.84,True,True,False,False,False,0.978445291519165,,,,,False,22.65
+gtzan_metal_metal.00071.wav,v3,speed 2% + 10 s excerpt,48093,27.84,False,False,False,False,,0.0480496846139431,,,,,,5.82
+gtzan_metal_metal.00071.wav,v3,averaging x0.5,48093,27.84,False,False,False,False,,0.28101542592048645,,,,,,20.23
+gtzan_metal_metal.00071.wav,v3,averaging x1,48093,27.84,False,False,False,False,,0.014962950721383095,,,,,,20.33
+gtzan_metal_metal.00071.wav,v3,averaging x2,48093,27.84,True,False,True,False,,0.9741377234458923,,,,,,3.27
+gtzan_metal_metal.00071.wav,p4,no attack,3005,27.76,True,True,False,False,False,0.9966902136802673,23.139275663473832,0,True,,False,3.15
+gtzan_metal_metal.00071.wav,p4,mp3 128 kbps,3005,27.76,True,True,False,False,False,0.9967368245124817,23.185919013601595,0,True,,False,3.13
+gtzan_metal_metal.00071.wav,p4,mp3 64 kbps,3005,27.76,True,True,False,False,False,0.9957455992698669,22.99742309824262,0,True,,False,2.77
+gtzan_metal_metal.00071.wav,p4,trim start,3005,27.76,True,True,False,False,,0.9966035485267639,23.039583633673594,0,True,,,3.0
+gtzan_metal_metal.00071.wav,p4,10 s excerpt,3005,27.76,True,True,False,False,False,0.9932070970535278,10.558355338773577,0,True,,False,0.44
+gtzan_metal_metal.00071.wav,p4,5 s excerpt,3005,27.76,True,True,False,False,False,0.9982691407203674,5.728770122585201,0,True,,False,0.24
+gtzan_metal_metal.00071.wav,p4,3 s excerpt,3005,27.76,True,False,False,True,False,0.9994330406188965,2.8352163488560698,0,False,,False,0.14
+gtzan_metal_metal.00071.wav,p4,speed 1%,3005,27.76,False,False,False,False,False,0.04015791788697243,,,,,False,43.71
+gtzan_metal_metal.00071.wav,p4,speed 5%,3005,27.76,False,False,False,False,False,0.030353929847478867,,,,,False,27.38
+gtzan_metal_metal.00071.wav,p4,speed 10%,3005,27.76,False,False,False,False,False,0.03687040135264397,,,,,False,50.82
+gtzan_metal_metal.00071.wav,p4,speed 2% + 10 s excerpt,3005,27.76,False,False,False,False,,0.04245995730161667,,,,,,11.86
+gtzan_metal_metal.00071.wav,p4,averaging x0.5,3005,27.76,True,True,False,False,,0.9850686192512512,23.13854527725833,0,True,,,2.62
+gtzan_metal_metal.00071.wav,p4,averaging x1,3005,27.76,True,True,False,False,,0.9690380096435547,22.881746173753818,3,True,,,2.98
+gtzan_metal_metal.00071.wav,p4,averaging x2,3005,27.76,True,True,False,False,,0.9785205125808716,21.413673109249725,4,True,,,2.65
+gtzan_country_country.00017.wav,v3,no attack,44364,29.93,True,True,False,False,False,0.999255359172821,,,,,False,1.69
+gtzan_country_country.00017.wav,v3,mp3 128 kbps,44364,29.93,True,True,False,False,False,0.9992590546607971,,,,,False,1.91
+gtzan_country_country.00017.wav,v3,mp3 64 kbps,44364,29.93,True,True,False,False,False,0.9993169903755188,,,,,False,1.99
+gtzan_country_country.00017.wav,v3,trim start,44364,29.93,True,True,False,False,,0.9992296695709229,,,,,,3.22
+gtzan_country_country.00017.wav,v3,10 s excerpt,44364,29.93,True,True,False,False,False,1.0,,,,,False,0.42
+gtzan_country_country.00017.wav,v3,5 s excerpt,44364,29.93,True,True,False,False,False,1.0,,,,,False,0.26
+gtzan_country_country.00017.wav,v3,3 s excerpt,44364,29.93,True,True,False,False,False,1.0,,,,,False,0.14
+gtzan_country_country.00017.wav,v3,speed 1%,44364,29.93,True,True,False,False,False,0.9968664050102234,,,,,False,12.31
+gtzan_country_country.00017.wav,v3,speed 5%,44364,29.93,True,True,False,False,False,0.9954889416694641,,,,,False,18.05
+gtzan_country_country.00017.wav,v3,speed 10%,44364,29.93,True,True,False,False,False,0.9990313649177551,,,,,False,18.46
+gtzan_country_country.00017.wav,v3,speed 2% + 10 s excerpt,44364,29.93,True,True,False,False,,0.9971369504928589,,,,,,6.36
+gtzan_country_country.00017.wav,v3,averaging x0.5,44364,29.93,True,True,False,False,,0.8284953236579895,,,,,,1.9
+gtzan_country_country.00017.wav,v3,averaging x1,44364,29.93,False,False,False,False,,0.119102843105793,,,,,,16.23
+gtzan_country_country.00017.wav,v3,averaging x2,44364,29.93,True,False,True,False,,0.9196856021881104,,,,,,2.04
+gtzan_country_country.00017.wav,p4,no attack,2772,29.85,True,True,False,False,False,0.9842842221260071,23.27940304687453,0,True,,False,1.9
+gtzan_country_country.00017.wav,p4,mp3 128 kbps,2772,29.85,True,True,False,False,False,0.9849869012832642,23.25959924786701,0,True,,False,1.86
+gtzan_country_country.00017.wav,p4,mp3 64 kbps,2772,29.85,True,True,False,False,False,0.9831146001815796,23.406896707756577,0,True,,False,1.97
+gtzan_country_country.00017.wav,p4,trim start,2772,29.85,True,True,False,False,,0.9837422966957092,22.798999398895194,0,True,,,2.83
+gtzan_country_country.00017.wav,p4,10 s excerpt,2772,29.85,True,True,False,False,False,1.0,12.464632216581062,0,True,,False,0.49
+gtzan_country_country.00017.wav,p4,5 s excerpt,2772,29.85,True,True,False,False,False,1.0,6.587712662636144,0,True,,False,0.24
+gtzan_country_country.00017.wav,p4,3 s excerpt,2772,29.85,True,False,False,True,False,1.0,3.4943532881971224,0,True,,False,0.18
+gtzan_country_country.00017.wav,p4,speed 1%,2772,29.85,True,True,False,False,False,0.9540931582450867,22.94475491613797,0,True,,False,37.17
+gtzan_country_country.00017.wav,p4,speed 5%,2772,29.85,True,True,False,False,False,0.9752874374389648,23.346378895020795,0,True,,False,35.0
+gtzan_country_country.00017.wav,p4,speed 10%,2772,29.85,True,True,False,False,False,0.9858904480934143,23.39873644477291,0,True,,False,45.83
+gtzan_country_country.00017.wav,p4,speed 2% + 10 s excerpt,2772,29.85,True,True,False,False,,0.9323899745941162,9.417654312501455,0,True,,,10.3
+gtzan_country_country.00017.wav,p4,averaging x0.5,2772,29.85,True,True,False,False,,0.9710010290145874,23.162010197182653,0,True,,,1.64
+gtzan_country_country.00017.wav,p4,averaging x1,2772,29.85,True,True,False,False,,0.971939206123352,22.973176645020928,4,True,,,1.9
+gtzan_country_country.00017.wav,p4,averaging x2,2772,29.85,True,True,False,False,,0.9987949728965759,22.269257786783285,4,True,,,1.9
+gtzan_disco_disco.00022.wav,v3,no attack,64470,29.11,True,True,False,False,False,0.9979515075683594,,,,,False,1.9
+gtzan_disco_disco.00022.wav,v3,mp3 128 kbps,64470,29.11,True,True,False,False,False,0.9978580474853516,,,,,False,1.92
+gtzan_disco_disco.00022.wav,v3,mp3 64 kbps,64470,29.11,True,True,False,False,False,0.9982914328575134,,,,,False,1.93
+gtzan_disco_disco.00022.wav,v3,trim start,64470,29.11,True,True,False,False,,0.9978810548782349,,,,,,1.88
+gtzan_disco_disco.00022.wav,v3,10 s excerpt,64470,29.11,True,True,False,False,False,0.9949395656585693,,,,,False,0.45
+gtzan_disco_disco.00022.wav,v3,5 s excerpt,64470,29.11,True,True,False,False,False,0.9987308979034424,,,,,False,0.23
+gtzan_disco_disco.00022.wav,v3,3 s excerpt,64470,29.11,True,True,False,False,False,0.9999002814292908,,,,,False,0.13
+gtzan_disco_disco.00022.wav,v3,speed 1%,64470,29.11,True,True,False,False,False,0.9972907900810242,,,,,False,17.52
+gtzan_disco_disco.00022.wav,v3,speed 5%,64470,29.11,True,True,False,False,False,0.9953950047492981,,,,,False,16.58
+gtzan_disco_disco.00022.wav,v3,speed 10%,64470,29.11,True,True,False,False,False,0.9977334141731262,,,,,False,16.71
+gtzan_disco_disco.00022.wav,v3,speed 2% + 10 s excerpt,64470,29.11,True,True,False,False,,0.9963608980178833,,,,,,4.57
+gtzan_disco_disco.00022.wav,v3,averaging x0.5,64470,29.11,False,False,False,False,,0.4296315610408783,,,,,,14.17
+gtzan_disco_disco.00022.wav,v3,averaging x1,64470,29.11,False,False,False,False,,0.027772899717092514,,,,,,11.33
+gtzan_disco_disco.00022.wav,v3,averaging x2,64470,29.11,True,False,True,False,,0.9809167981147766,,,,,,1.84
+gtzan_disco_disco.00022.wav,p4,no attack,4029,28.97,True,True,False,False,False,0.9995548129081726,23.759995932575773,0,True,,False,1.95
+gtzan_disco_disco.00022.wav,p4,mp3 128 kbps,4029,28.97,True,True,False,False,False,0.9995899200439453,23.702496645633104,0,True,,False,2.09
+gtzan_disco_disco.00022.wav,p4,mp3 64 kbps,4029,28.97,True,True,False,False,False,0.9995327591896057,23.871558103419364,0,True,,False,2.07
+gtzan_disco_disco.00022.wav,p4,trim start,4029,28.97,True,True,False,False,,0.9995399713516235,23.775660265546712,0,True,,,1.77
+gtzan_disco_disco.00022.wav,p4,10 s excerpt,4029,28.97,True,True,False,False,False,0.9996169209480286,11.285922921680264,0,True,,False,0.53
+gtzan_disco_disco.00022.wav,p4,5 s excerpt,4029,28.97,True,True,False,False,False,0.9989945888519287,6.094858003647246,0,True,,False,0.24
+gtzan_disco_disco.00022.wav,p4,3 s excerpt,4029,28.97,True,False,False,True,False,0.9999719262123108,3.0577020858674597,0,True,,False,0.13
+gtzan_disco_disco.00022.wav,p4,speed 1%,4029,28.97,True,True,False,False,False,0.9794949889183044,23.9844487182079,0,True,,False,42.96
+gtzan_disco_disco.00022.wav,p4,speed 5%,4029,28.97,True,True,False,False,False,0.9802531599998474,23.966803193326246,0,True,,False,39.72
+gtzan_disco_disco.00022.wav,p4,speed 10%,4029,28.97,True,True,False,False,False,0.999467134475708,23.986016128637402,0,True,,False,54.92
+gtzan_disco_disco.00022.wav,p4,speed 2% + 10 s excerpt,4029,28.97,False,False,False,False,,0.07131313532590866,,,,,,13.6
+gtzan_disco_disco.00022.wav,p4,averaging x0.5,4029,28.97,True,True,False,False,,0.996503472328186,24.11206208874651,0,True,,,1.81
+gtzan_disco_disco.00022.wav,p4,averaging x1,4029,28.97,True,True,False,False,,0.9824056029319763,23.709332968843075,4,True,,,1.82
+gtzan_disco_disco.00022.wav,p4,averaging x2,4029,28.97,True,True,False,False,,0.9865249395370483,22.778954543744856,4,True,,,1.9
+gtzan_pop_pop.00035.wav,v3,no attack,747,28.3,True,True,False,False,False,0.9961512088775635,,,,,False,2.91
+gtzan_pop_pop.00035.wav,v3,mp3 128 kbps,747,28.3,True,True,False,False,False,0.9963590502738953,,,,,False,2.92
+gtzan_pop_pop.00035.wav,v3,mp3 64 kbps,747,28.3,True,True,False,False,False,0.996268093585968,,,,,False,2.67
+gtzan_pop_pop.00035.wav,v3,trim start,747,28.3,True,True,False,False,,0.9960185289382935,,,,,,2.11
+gtzan_pop_pop.00035.wav,v3,10 s excerpt,747,28.3,True,True,False,False,False,0.9905160069465637,,,,,False,0.5
+gtzan_pop_pop.00035.wav,v3,5 s excerpt,747,28.3,True,True,False,False,False,0.9987067580223083,,,,,False,0.23
+gtzan_pop_pop.00035.wav,v3,3 s excerpt,747,28.3,True,True,False,False,False,0.9999917149543762,,,,,False,0.12
+gtzan_pop_pop.00035.wav,v3,speed 1%,747,28.3,True,True,False,False,False,0.9906803369522095,,,,,False,14.87
+gtzan_pop_pop.00035.wav,v3,speed 5%,747,28.3,True,True,False,False,False,0.9949444532394409,,,,,False,14.39
+gtzan_pop_pop.00035.wav,v3,speed 10%,747,28.3,True,True,False,False,False,0.9938375353813171,,,,,False,16.59
+gtzan_pop_pop.00035.wav,v3,speed 2% + 10 s excerpt,747,28.3,True,True,False,False,,0.9775101542472839,,,,,,6.88
+gtzan_pop_pop.00035.wav,v3,averaging x0.5,747,28.3,False,False,False,False,,0.4464402496814728,,,,,,15.85
+gtzan_pop_pop.00035.wav,v3,averaging x1,747,28.3,False,False,False,False,,0.04995992034673691,,,,,,13.26
+gtzan_pop_pop.00035.wav,v3,averaging x2,747,28.3,True,False,True,False,,0.9359524846076965,,,,,,3.15
+gtzan_pop_pop.00035.wav,p4,no attack,46,28.29,True,True,False,False,False,0.9752731323242188,22.309724594450568,0,True,,False,3.06
+gtzan_pop_pop.00035.wav,p4,mp3 128 kbps,46,28.29,True,True,False,False,False,0.9750629663467407,22.30696266378813,0,True,,False,2.99
+gtzan_pop_pop.00035.wav,p4,mp3 64 kbps,46,28.29,True,True,False,False,False,0.981831431388855,22.260483087496826,0,True,,False,3.34
+gtzan_pop_pop.00035.wav,p4,trim start,46,28.29,True,True,False,False,,0.9744260907173157,22.392060309309493,0,True,,,1.99
+gtzan_pop_pop.00035.wav,p4,10 s excerpt,46,28.29,True,True,False,False,False,0.9897671937942505,10.290472765695778,0,True,,False,0.59
+gtzan_pop_pop.00035.wav,p4,5 s excerpt,46,28.29,True,True,False,False,False,0.999617338180542,5.990688456695754,0,True,,False,0.23
+gtzan_pop_pop.00035.wav,p4,3 s excerpt,46,28.29,True,False,False,True,False,0.9999598264694214,2.714294790423416,0,False,,False,0.11
+gtzan_pop_pop.00035.wav,p4,speed 1%,46,28.29,True,True,False,False,False,0.9524015188217163,21.926034823903944,0,True,,False,36.33
+gtzan_pop_pop.00035.wav,p4,speed 5%,46,28.29,True,True,False,False,False,0.9665869474411011,21.88158659453857,0,True,,False,32.43
+gtzan_pop_pop.00035.wav,p4,speed 10%,46,28.29,False,False,False,False,False,0.01871638000011444,,,,,False,24.77
+gtzan_pop_pop.00035.wav,p4,speed 2% + 10 s excerpt,46,28.29,False,False,False,False,,0.09653191268444061,,,,,,12.69
+gtzan_pop_pop.00035.wav,p4,averaging x0.5,46,28.29,True,True,False,False,,0.9327026009559631,22.43925910601501,0,True,,,2.8
+gtzan_pop_pop.00035.wav,p4,averaging x1,46,28.29,True,True,False,False,,0.9002182483673096,22.025594672073222,3,True,,,2.87
+gtzan_pop_pop.00035.wav,p4,averaging x2,46,28.29,True,True,False,False,,0.9803211092948914,21.191999193639326,4,True,,,2.58
+gtzan_jazz_jazz.00080.wav,v3,no attack,13600,26.87,True,True,False,False,False,0.9893567562103271,,,,,False,1.97
+gtzan_jazz_jazz.00080.wav,v3,mp3 128 kbps,13600,26.87,True,True,False,False,False,0.9898834824562073,,,,,False,1.79
+gtzan_jazz_jazz.00080.wav,v3,mp3 64 kbps,13600,26.87,True,True,False,False,False,0.9883605241775513,,,,,False,1.84
+gtzan_jazz_jazz.00080.wav,v3,trim start,13600,26.87,True,True,False,False,,0.9890598654747009,,,,,,1.94
+gtzan_jazz_jazz.00080.wav,v3,10 s excerpt,13600,26.87,True,True,False,False,False,0.9774498343467712,,,,,False,0.51
+gtzan_jazz_jazz.00080.wav,v3,5 s excerpt,13600,26.87,True,True,False,False,False,0.9852421283721924,,,,,False,0.21
+gtzan_jazz_jazz.00080.wav,v3,3 s excerpt,13600,26.87,True,True,False,False,False,0.9941152334213257,,,,,False,0.13
+gtzan_jazz_jazz.00080.wav,v3,speed 1%,13600,26.87,True,True,False,False,False,0.9384710788726807,,,,,False,15.45
+gtzan_jazz_jazz.00080.wav,v3,speed 5%,13600,26.87,True,True,False,False,False,0.963233232498169,,,,,False,17.88
+gtzan_jazz_jazz.00080.wav,v3,speed 10%,13600,26.87,True,True,False,False,False,0.8610835671424866,,,,,False,14.39
+gtzan_jazz_jazz.00080.wav,v3,speed 2% + 10 s excerpt,13600,26.87,False,False,False,False,,0.013652357272803783,,,,,,5.8
+gtzan_jazz_jazz.00080.wav,v3,averaging x0.5,13600,26.87,False,False,False,False,,0.30657103657722473,,,,,,14.9
+gtzan_jazz_jazz.00080.wav,v3,averaging x1,13600,26.87,False,False,False,False,,0.04433051496744156,,,,,,15.74
+gtzan_jazz_jazz.00080.wav,v3,averaging x2,13600,26.87,True,False,True,False,,0.9842678308486938,,,,,,1.98
+gtzan_jazz_jazz.00080.wav,p4,no attack,850,26.89,True,True,False,False,False,0.9681119918823242,22.19591704395471,0,True,,False,1.94
+gtzan_jazz_jazz.00080.wav,p4,mp3 128 kbps,850,26.89,True,True,False,False,False,0.9682607650756836,22.211714777258717,0,True,,False,2.03
+gtzan_jazz_jazz.00080.wav,p4,mp3 64 kbps,850,26.89,True,True,False,False,False,0.9643650054931641,22.161577453973443,0,True,,False,2.0
+gtzan_jazz_jazz.00080.wav,p4,trim start,850,26.89,True,True,False,False,,0.967417299747467,20.993041503851266,0,True,,,2.17
+gtzan_jazz_jazz.00080.wav,p4,10 s excerpt,850,26.89,True,True,False,False,False,0.9862410426139832,10.413250228024083,0,True,,False,0.51
+gtzan_jazz_jazz.00080.wav,p4,5 s excerpt,850,26.89,True,True,False,False,False,0.9867545962333679,5.5770957279641555,0,True,,False,0.3
+gtzan_jazz_jazz.00080.wav,p4,3 s excerpt,850,26.89,True,False,False,True,False,0.9992210268974304,3.029489301539538,0,True,,False,0.17
+gtzan_jazz_jazz.00080.wav,p4,speed 1%,850,26.89,False,False,False,False,False,0.06531338393688202,,,,,False,42.54
+gtzan_jazz_jazz.00080.wav,p4,speed 5%,850,26.89,False,False,False,False,False,0.027639787644147873,,,,,False,35.52
+gtzan_jazz_jazz.00080.wav,p4,speed 10%,850,26.89,False,False,False,False,False,0.015931449830532074,,,,,False,31.57
+gtzan_jazz_jazz.00080.wav,p4,speed 2% + 10 s excerpt,850,26.89,False,False,False,False,,0.009914305992424488,,,,,,12.69
+gtzan_jazz_jazz.00080.wav,p4,averaging x0.5,850,26.89,True,True,False,False,,0.9100638031959534,22.311520146488206,0,True,,,1.87
+gtzan_jazz_jazz.00080.wav,p4,averaging x1,850,26.89,True,True,False,False,,0.8678331971168518,22.039481962852356,3,True,,,1.83
+gtzan_jazz_jazz.00080.wav,p4,averaging x2,850,26.89,True,True,False,False,,0.9448995590209961,20.31418111595732,4,True,,,2.01
+gtzan_country_country.00016.wav,v3,no attack,47819,29.75,True,True,False,False,False,0.9999813437461853,,,,,False,1.93
+gtzan_country_country.00016.wav,v3,mp3 128 kbps,47819,29.75,True,True,False,False,False,0.9999813437461853,,,,,False,2.08
+gtzan_country_country.00016.wav,v3,mp3 64 kbps,47819,29.75,True,True,False,False,False,0.9999778866767883,,,,,False,1.76
+gtzan_country_country.00016.wav,v3,trim start,47819,29.75,True,True,False,False,,0.9999807476997375,,,,,,2.74
+gtzan_country_country.00016.wav,v3,10 s excerpt,47819,29.75,True,True,False,False,False,0.9999972581863403,,,,,False,0.5
+gtzan_country_country.00016.wav,v3,5 s excerpt,47819,29.75,True,True,False,False,False,1.0,,,,,False,0.2
+gtzan_country_country.00016.wav,v3,3 s excerpt,47819,29.75,True,True,False,False,False,0.9999912977218628,,,,,False,0.15
+gtzan_country_country.00016.wav,v3,speed 1%,47819,29.75,True,True,False,False,False,0.9999369382858276,,,,,False,16.83
+gtzan_country_country.00016.wav,v3,speed 5%,47819,29.75,True,True,False,False,False,0.9997276067733765,,,,,False,18.54
+gtzan_country_country.00016.wav,v3,speed 10%,47819,29.75,True,True,False,False,False,0.9999822974205017,,,,,False,19.13
+gtzan_country_country.00016.wav,v3,speed 2% + 10 s excerpt,47819,29.75,True,True,False,False,,0.999997615814209,,,,,,5.32
+gtzan_country_country.00016.wav,v3,averaging x0.5,47819,29.75,True,True,False,False,,0.8540732860565186,,,,,,1.92
+gtzan_country_country.00016.wav,v3,averaging x1,47819,29.75,False,False,False,False,,0.038050297647714615,,,,,,12.95
+gtzan_country_country.00016.wav,v3,averaging x2,47819,29.75,True,False,True,False,,0.9929503798484802,,,,,,1.86
+gtzan_country_country.00016.wav,p4,no attack,2988,29.75,True,True,False,False,False,0.9999886751174927,24.428384737008496,0,True,,False,1.92
+gtzan_country_country.00016.wav,p4,mp3 128 kbps,2988,29.75,True,True,False,False,False,0.9999885559082031,24.449814926890504,0,True,,False,2.08
+gtzan_country_country.00016.wav,p4,mp3 64 kbps,2988,29.75,True,True,False,False,False,0.9999874234199524,24.357935492066012,0,True,,False,1.94
+gtzan_country_country.00016.wav,p4,trim start,2988,29.75,True,True,False,False,,0.9999883770942688,24.369287360530063,0,True,,,2.93
+gtzan_country_country.00016.wav,p4,10 s excerpt,2988,29.75,True,True,False,False,False,0.9999932050704956,11.242398907531102,0,True,,False,0.6
+gtzan_country_country.00016.wav,p4,5 s excerpt,2988,29.75,True,True,False,False,False,1.0,6.442591379796916,0,True,,False,0.25
+gtzan_country_country.00016.wav,p4,3 s excerpt,2988,29.75,True,False,False,True,False,0.9999696612358093,3.278735957510252,0,True,,False,0.12
+gtzan_country_country.00016.wav,p4,speed 1%,2988,29.75,True,True,False,False,False,0.9997262954711914,23.681981763052352,0,True,,False,46.43
+gtzan_country_country.00016.wav,p4,speed 5%,2988,29.75,True,True,False,False,False,0.9997661709785461,23.71098083872122,0,True,,False,36.76
+gtzan_country_country.00016.wav,p4,speed 10%,2988,29.75,True,True,False,False,False,0.9999881982803345,24.42662575556305,0,True,,False,42.89
+gtzan_country_country.00016.wav,p4,speed 2% + 10 s excerpt,2988,29.75,False,False,False,False,,0.0038360231555998325,,,,,,13.76
+gtzan_country_country.00016.wav,p4,averaging x0.5,2988,29.75,True,True,False,False,,0.9999374747276306,24.387394587181813,0,True,,,2.11
+gtzan_country_country.00016.wav,p4,averaging x1,2988,29.75,True,True,False,False,,0.9998217821121216,24.245553350069397,3,True,,,1.99
+gtzan_country_country.00016.wav,p4,averaging x2,2988,29.75,True,True,False,False,,0.9998981952667236,22.517985035519665,4,True,,,2.04
+gtzan_blues_blues.00067.wav,v3,no attack,63087,28.11,True,True,False,False,False,0.9984897971153259,,,,,False,1.96
+gtzan_blues_blues.00067.wav,v3,mp3 128 kbps,63087,28.11,True,True,False,False,False,0.9984800815582275,,,,,False,2.07
+gtzan_blues_blues.00067.wav,v3,mp3 64 kbps,63087,28.11,True,True,False,False,False,0.9982185363769531,,,,,False,1.93
+gtzan_blues_blues.00067.wav,v3,trim start,63087,28.11,True,True,False,False,,0.9985384345054626,,,,,,2.78
+gtzan_blues_blues.00067.wav,v3,10 s excerpt,63087,28.11,True,True,False,False,False,0.9993172883987427,,,,,False,0.48
+gtzan_blues_blues.00067.wav,v3,5 s excerpt,63087,28.11,True,True,False,False,False,0.9969441890716553,,,,,False,0.26
+gtzan_blues_blues.00067.wav,v3,3 s excerpt,63087,28.11,True,True,False,False,False,0.9970768690109253,,,,,False,0.14
+gtzan_blues_blues.00067.wav,v3,speed 1%,63087,28.11,True,True,False,False,False,0.9882761240005493,,,,,False,14.1
+gtzan_blues_blues.00067.wav,v3,speed 5%,63087,28.11,True,True,False,False,False,0.9896090626716614,,,,,False,19.92
+gtzan_blues_blues.00067.wav,v3,speed 10%,63087,28.11,True,True,False,False,False,0.9982656240463257,,,,,False,19.19
+gtzan_blues_blues.00067.wav,v3,speed 2% + 10 s excerpt,63087,28.11,True,True,False,False,,0.997817873954773,,,,,,5.04
+gtzan_blues_blues.00067.wav,v3,averaging x0.5,63087,28.11,False,False,False,False,,0.403909295797348,,,,,,15.23
+gtzan_blues_blues.00067.wav,v3,averaging x1,63087,28.11,False,False,False,False,,0.025239866226911545,,,,,,13.81
+gtzan_blues_blues.00067.wav,v3,averaging x2,63087,28.11,True,False,True,False,,0.9857425689697266,,,,,,2.09
+gtzan_blues_blues.00067.wav,p4,no attack,3942,28.14,True,True,False,False,False,0.9972515106201172,24.97861359696021,0,True,,False,2.01
+gtzan_blues_blues.00067.wav,p4,mp3 128 kbps,3942,28.14,True,True,False,False,False,0.9972060322761536,24.96726749029648,0,True,,False,2.13
+gtzan_blues_blues.00067.wav,p4,mp3 64 kbps,3942,28.14,True,True,False,False,False,0.996602475643158,24.661644853465138,0,True,,False,1.91
+gtzan_blues_blues.00067.wav,p4,trim start,3942,28.14,True,True,False,False,,0.9971630573272705,24.237419515931787,0,True,,,3.15
+gtzan_blues_blues.00067.wav,p4,10 s excerpt,3942,28.14,True,True,False,False,False,0.9924107789993286,10.864570841545863,0,True,,False,0.72
+gtzan_blues_blues.00067.wav,p4,5 s excerpt,3942,28.14,True,True,False,False,False,0.9998764991760254,6.335049226014644,0,True,,False,0.3
+gtzan_blues_blues.00067.wav,p4,3 s excerpt,3942,28.14,True,False,False,True,False,0.9998233914375305,3.238214456904779,0,True,,False,0.18
+gtzan_blues_blues.00067.wav,p4,speed 1%,3942,28.14,True,True,False,False,False,0.9802405834197998,23.218068033713433,0,True,,False,37.94
+gtzan_blues_blues.00067.wav,p4,speed 5%,3942,28.14,True,True,False,False,False,0.9882596135139465,23.992418361179087,0,True,,False,40.23
+gtzan_blues_blues.00067.wav,p4,speed 10%,3942,28.14,False,False,False,False,False,0.039639003574848175,,,,,False,47.64
+gtzan_blues_blues.00067.wav,p4,speed 2% + 10 s excerpt,3942,28.14,False,False,False,False,,0.017244817689061165,,,,,,10.94
+gtzan_blues_blues.00067.wav,p4,averaging x0.5,3942,28.14,True,True,False,False,,0.9744669795036316,24.916090345621093,0,True,,,2.02
+gtzan_blues_blues.00067.wav,p4,averaging x1,3942,28.14,True,True,False,False,,0.9497007131576538,24.04076018764627,4,True,,,1.96
+gtzan_blues_blues.00067.wav,p4,averaging x2,3942,28.14,True,True,False,False,,0.9638732075691223,22.36401742394378,4,True,,,1.98
+gtzan_country_country.00074.wav,v3,no attack,51638,28.03,True,True,False,False,False,0.9996784329414368,,,,,False,2.08
+gtzan_country_country.00074.wav,v3,mp3 128 kbps,51638,28.03,True,True,False,False,False,0.9996609091758728,,,,,False,2.12
+gtzan_country_country.00074.wav,v3,mp3 64 kbps,51638,28.03,True,True,False,False,False,0.9996512532234192,,,,,False,1.83
+gtzan_country_country.00074.wav,v3,trim start,51638,28.03,True,True,False,False,,0.9996673464775085,,,,,,3.18
+gtzan_country_country.00074.wav,v3,10 s excerpt,51638,28.03,True,True,False,False,False,0.999993085861206,,,,,False,0.55
+gtzan_country_country.00074.wav,v3,5 s excerpt,51638,28.03,True,True,False,False,False,0.99998939037323,,,,,False,0.24
+gtzan_country_country.00074.wav,v3,3 s excerpt,51638,28.03,True,True,False,False,False,0.9999921321868896,,,,,False,0.13
+gtzan_country_country.00074.wav,v3,speed 1%,51638,28.03,True,True,False,False,False,0.9870274662971497,,,,,False,18.07
+gtzan_country_country.00074.wav,v3,speed 5%,51638,28.03,True,True,False,False,False,0.9907868504524231,,,,,False,17.84
+gtzan_country_country.00074.wav,v3,speed 10%,51638,28.03,True,True,False,False,False,0.9995866417884827,,,,,False,19.48
+gtzan_country_country.00074.wav,v3,speed 2% + 10 s excerpt,51638,28.03,True,True,False,False,,0.999988317489624,,,,,,5.78
+gtzan_country_country.00074.wav,v3,averaging x0.5,51638,28.03,True,True,False,False,,0.8415852785110474,,,,,,1.98
+gtzan_country_country.00074.wav,v3,averaging x1,51638,28.03,False,False,False,False,,0.028489014133810997,,,,,,13.81
+gtzan_country_country.00074.wav,v3,averaging x2,51638,28.03,True,False,True,False,,0.9762402176856995,,,,,,2.02
+gtzan_country_country.00074.wav,p4,no attack,3227,28.14,True,True,False,False,False,0.999946653842926,24.3531019547334,0,True,,False,1.93
+gtzan_country_country.00074.wav,p4,mp3 128 kbps,3227,28.14,True,True,False,False,False,0.9999469518661499,24.392695405486194,0,True,,False,1.84
+gtzan_country_country.00074.wav,p4,mp3 64 kbps,3227,28.14,True,True,False,False,False,0.9999421834945679,24.156759112357413,0,True,,False,1.95
+gtzan_country_country.00074.wav,p4,trim start,3227,28.14,True,True,False,False,,0.9999448657035828,23.397186510931643,0,True,,,3.14
+gtzan_country_country.00074.wav,p4,10 s excerpt,3227,28.14,True,True,False,False,False,0.9999768733978271,12.144503663999577,0,True,,False,0.48
+gtzan_country_country.00074.wav,p4,5 s excerpt,3227,28.14,True,True,False,False,False,0.9999837279319763,6.154097747574532,0,True,,False,0.23
+gtzan_country_country.00074.wav,p4,3 s excerpt,3227,28.14,True,False,False,True,False,0.9999483227729797,2.9739411583269293,0,True,,False,0.19
+gtzan_country_country.00074.wav,p4,speed 1%,3227,28.14,True,True,False,False,False,0.9997145533561707,24.155564300573772,0,True,,False,34.14
+gtzan_country_country.00074.wav,p4,speed 5%,3227,28.14,True,True,False,False,False,0.999496579170227,23.88604240515019,0,True,,False,38.18
+gtzan_country_country.00074.wav,p4,speed 10%,3227,28.14,True,True,False,False,False,0.9894949793815613,23.45498960503445,0,True,,False,53.92
+gtzan_country_country.00074.wav,p4,speed 2% + 10 s excerpt,3227,28.14,False,False,False,False,,0.04167860001325607,,,,,,15.02
+gtzan_country_country.00074.wav,p4,averaging x0.5,3227,28.14,True,True,False,False,,0.9997853636741638,24.835169989043877,0,True,,,2.04
+gtzan_country_country.00074.wav,p4,averaging x1,3227,28.14,True,True,False,False,,0.9993898868560791,24.660643954023538,4,True,,,2.1
+gtzan_country_country.00074.wav,p4,averaging x2,3227,28.14,True,True,False,False,,0.9998233318328857,23.699076110746745,4,True,,,1.96
+gtzan_hiphop_hiphop.00010.wav,v3,no attack,4490,28.46,True,True,False,False,False,0.9951859712600708,,,,,False,1.93
+gtzan_hiphop_hiphop.00010.wav,v3,mp3 128 kbps,4490,28.46,True,True,False,False,False,0.9951798915863037,,,,,False,2.0
+gtzan_hiphop_hiphop.00010.wav,v3,mp3 64 kbps,4490,28.46,True,True,False,False,False,0.9939056038856506,,,,,False,1.89
+gtzan_hiphop_hiphop.00010.wav,v3,trim start,4490,28.46,True,True,False,False,,0.9951119422912598,,,,,,3.5
+gtzan_hiphop_hiphop.00010.wav,v3,10 s excerpt,4490,28.46,True,True,False,False,False,0.9852868318557739,,,,,False,0.56
+gtzan_hiphop_hiphop.00010.wav,v3,5 s excerpt,4490,28.46,True,True,False,False,False,0.9815764427185059,,,,,False,0.25
+gtzan_hiphop_hiphop.00010.wav,v3,3 s excerpt,4490,28.46,True,True,False,False,False,0.9999987483024597,,,,,False,0.13
+gtzan_hiphop_hiphop.00010.wav,v3,speed 1%,4490,28.46,True,True,False,False,False,0.9926218390464783,,,,,False,18.1
+gtzan_hiphop_hiphop.00010.wav,v3,speed 5%,4490,28.46,True,True,False,False,False,0.9934645295143127,,,,,False,20.62
+gtzan_hiphop_hiphop.00010.wav,v3,speed 10%,4490,28.46,True,True,False,False,False,0.9953262805938721,,,,,False,17.28
+gtzan_hiphop_hiphop.00010.wav,v3,speed 2% + 10 s excerpt,4490,28.46,True,True,False,False,,0.9733524322509766,,,,,,6.13
+gtzan_hiphop_hiphop.00010.wav,v3,averaging x0.5,4490,28.46,False,False,False,False,,0.38040459156036377,,,,,,16.21
+gtzan_hiphop_hiphop.00010.wav,v3,averaging x1,4490,28.46,False,False,False,False,,0.007648077793419361,,,,,,12.85
+gtzan_hiphop_hiphop.00010.wav,v3,averaging x2,4490,28.46,True,False,True,False,,0.9751772284507751,,,,,,1.89
+gtzan_hiphop_hiphop.00010.wav,p4,no attack,280,28.59,True,True,False,False,False,0.9988057017326355,23.728302652061398,0,True,,False,2.01
+gtzan_hiphop_hiphop.00010.wav,p4,mp3 128 kbps,280,28.59,True,True,False,False,False,0.9987922310829163,23.622921433495943,0,True,,False,2.03
+gtzan_hiphop_hiphop.00010.wav,p4,mp3 64 kbps,280,28.59,True,True,False,False,False,0.9987722635269165,23.636648640569433,0,True,,False,2.01
+gtzan_hiphop_hiphop.00010.wav,p4,trim start,280,28.59,True,True,False,False,,0.9987719058990479,23.884975214266102,0,True,,,3.46
+gtzan_hiphop_hiphop.00010.wav,p4,10 s excerpt,280,28.59,True,True,False,False,False,0.9975864887237549,11.183248221532873,0,True,,False,0.51
+gtzan_hiphop_hiphop.00010.wav,p4,5 s excerpt,280,28.59,True,True,False,False,False,0.9992543458938599,6.333008556102736,0,True,,False,0.27
+gtzan_hiphop_hiphop.00010.wav,p4,3 s excerpt,280,28.59,True,False,False,True,False,0.9998061656951904,2.9141461532446757,0,False,,False,0.22
+gtzan_hiphop_hiphop.00010.wav,p4,speed 1%,280,28.59,True,True,False,False,False,0.9974437355995178,23.463952947304236,0,True,,False,48.77
+gtzan_hiphop_hiphop.00010.wav,p4,speed 5%,280,28.59,True,True,False,False,False,0.9974424839019775,23.435722582254776,0,True,,False,46.91
+gtzan_hiphop_hiphop.00010.wav,p4,speed 10%,280,28.59,True,True,False,False,False,0.9988827109336853,23.645576558350278,0,True,,False,39.34
+gtzan_hiphop_hiphop.00010.wav,p4,speed 2% + 10 s excerpt,280,28.59,False,False,False,False,,0.02173582650721073,,,,,,12.22
+gtzan_hiphop_hiphop.00010.wav,p4,averaging x0.5,280,28.59,True,True,False,False,,0.9871010184288025,23.798554558187103,0,True,,,1.86
+gtzan_hiphop_hiphop.00010.wav,p4,averaging x1,280,28.59,True,True,False,False,,0.9703332185745239,23.440640301037046,3,True,,,2.23
+gtzan_hiphop_hiphop.00010.wav,p4,averaging x2,280,28.59,True,True,False,False,,0.9768727421760559,22.57944883973995,4,True,,,2.21
+gtzan_disco_disco.00023.wav,v3,no attack,14771,28.42,True,True,False,False,False,0.9984592795372009,,,,,False,2.1
+gtzan_disco_disco.00023.wav,v3,mp3 128 kbps,14771,28.42,True,True,False,False,False,0.9984696507453918,,,,,False,2.29
+gtzan_disco_disco.00023.wav,v3,mp3 64 kbps,14771,28.42,True,True,False,False,False,0.9980127215385437,,,,,False,1.86
+gtzan_disco_disco.00023.wav,v3,trim start,14771,28.42,True,True,False,False,,0.9984062314033508,,,,,,2.02
+gtzan_disco_disco.00023.wav,v3,10 s excerpt,14771,28.42,True,True,False,False,False,0.9966208934783936,,,,,False,0.48
+gtzan_disco_disco.00023.wav,v3,5 s excerpt,14771,28.42,True,True,False,False,False,0.9930751323699951,,,,,False,0.25
+gtzan_disco_disco.00023.wav,v3,3 s excerpt,14771,28.42,True,True,False,False,False,0.9997029304504395,,,,,False,0.17
+gtzan_disco_disco.00023.wav,v3,speed 1%,14771,28.42,True,True,False,False,False,0.9951311945915222,,,,,False,16.28
+gtzan_disco_disco.00023.wav,v3,speed 5%,14771,28.42,True,True,False,False,False,0.9946200251579285,,,,,False,18.08
+gtzan_disco_disco.00023.wav,v3,speed 10%,14771,28.42,True,True,False,False,False,0.9985603094100952,,,,,False,16.94
+gtzan_disco_disco.00023.wav,v3,speed 2% + 10 s excerpt,14771,28.42,False,False,False,False,,0.02314872108399868,,,,,,4.19
+gtzan_disco_disco.00023.wav,v3,averaging x0.5,14771,28.42,False,False,False,False,,0.30457934737205505,,,,,,13.66
+gtzan_disco_disco.00023.wav,v3,averaging x1,14771,28.42,False,False,False,False,,0.041948456317186356,,,,,,12.76
+gtzan_disco_disco.00023.wav,v3,averaging x2,14771,28.42,True,False,True,False,,0.9769556522369385,,,,,,2.08
+gtzan_disco_disco.00023.wav,p4,no attack,923,28.38,True,True,False,False,False,0.9989244937896729,23.406960390012873,0,True,,False,1.93
+gtzan_disco_disco.00023.wav,p4,mp3 128 kbps,923,28.38,True,True,False,False,False,0.9989538192749023,23.37338012418504,0,True,,False,1.9
+gtzan_disco_disco.00023.wav,p4,mp3 64 kbps,923,28.38,True,True,False,False,False,0.9990113377571106,23.183002575118216,0,True,,False,2.38
+gtzan_disco_disco.00023.wav,p4,trim start,923,28.38,True,True,False,False,,0.9988874793052673,22.85452524066782,0,True,,,1.99
+gtzan_disco_disco.00023.wav,p4,10 s excerpt,923,28.38,True,True,False,False,False,0.999739408493042,11.576783705524457,0,True,,False,0.56
+gtzan_disco_disco.00023.wav,p4,5 s excerpt,923,28.38,True,True,False,False,False,0.9996615052223206,6.134539280499524,0,True,,False,0.25
+gtzan_disco_disco.00023.wav,p4,3 s excerpt,923,28.38,True,False,False,True,False,0.9999555349349976,3.269928185171503,0,True,,False,0.15
+gtzan_disco_disco.00023.wav,p4,speed 1%,923,28.38,True,True,False,False,False,0.9983101487159729,22.79735377114699,0,True,,False,43.6
+gtzan_disco_disco.00023.wav,p4,speed 5%,923,28.38,False,False,False,False,False,0.028773954138159752,,,,,False,37.79
+gtzan_disco_disco.00023.wav,p4,speed 10%,923,28.38,False,False,False,False,False,0.024340955540537834,,,,,False,35.48
+gtzan_disco_disco.00023.wav,p4,speed 2% + 10 s excerpt,923,28.38,False,False,False,False,,0.019255267456173897,,,,,,11.86
+gtzan_disco_disco.00023.wav,p4,averaging x0.5,923,28.38,True,True,False,False,,0.99519282579422,23.624707311588423,0,True,,,2.19
+gtzan_disco_disco.00023.wav,p4,averaging x1,923,28.38,True,True,False,False,,0.9829725623130798,23.447013781457873,4,True,,,2.4
+gtzan_disco_disco.00023.wav,p4,averaging x2,923,28.38,True,True,False,False,,0.992382824420929,21.489274348049737,4,True,,,2.08
+gtzan_reggae_reggae.00024.wav,v3,no attack,23367,29.28,True,True,False,False,False,0.999993085861206,,,,,False,2.23
+gtzan_reggae_reggae.00024.wav,v3,mp3 128 kbps,23367,29.28,True,True,False,False,False,0.9999929666519165,,,,,False,2.46
+gtzan_reggae_reggae.00024.wav,v3,mp3 64 kbps,23367,29.28,True,True,False,False,False,0.9999927878379822,,,,,False,1.77
+gtzan_reggae_reggae.00024.wav,v3,trim start,23367,29.28,True,True,False,False,,0.999992847442627,,,,,,3.27
+gtzan_reggae_reggae.00024.wav,v3,10 s excerpt,23367,29.28,True,True,False,False,False,0.9999854564666748,,,,,False,0.42
+gtzan_reggae_reggae.00024.wav,v3,5 s excerpt,23367,29.28,True,True,False,False,False,0.9999996423721313,,,,,False,0.26
+gtzan_reggae_reggae.00024.wav,v3,3 s excerpt,23367,29.28,True,True,False,False,False,0.9999992847442627,,,,,False,0.17
+gtzan_reggae_reggae.00024.wav,v3,speed 1%,23367,29.28,True,True,False,False,False,0.9999164342880249,,,,,False,16.34
+gtzan_reggae_reggae.00024.wav,v3,speed 5%,23367,29.28,True,True,False,False,False,0.9999663233757019,,,,,False,17.32
+gtzan_reggae_reggae.00024.wav,v3,speed 10%,23367,29.28,True,True,False,False,False,0.9999927282333374,,,,,False,18.9
+gtzan_reggae_reggae.00024.wav,v3,speed 2% + 10 s excerpt,23367,29.28,True,True,False,False,,0.9999668598175049,,,,,,4.81
+gtzan_reggae_reggae.00024.wav,v3,averaging x0.5,23367,29.28,True,True,False,False,,0.8473886847496033,,,,,,1.85
+gtzan_reggae_reggae.00024.wav,v3,averaging x1,23367,29.28,False,False,False,False,,0.062458936125040054,,,,,,16.24
+gtzan_reggae_reggae.00024.wav,v3,averaging x2,23367,29.28,True,False,True,False,,0.9962766766548157,,,,,,2.23
+gtzan_reggae_reggae.00024.wav,p4,no attack,1460,29.28,True,True,False,False,False,0.999993622303009,25.235335916111346,0,True,,False,1.9
+gtzan_reggae_reggae.00024.wav,p4,mp3 128 kbps,1460,29.28,True,True,False,False,False,0.999993622303009,25.220813611471712,0,True,,False,2.14
+gtzan_reggae_reggae.00024.wav,p4,mp3 64 kbps,1460,29.28,True,True,False,False,False,0.9999922513961792,25.421757023643018,0,True,,False,1.81
+gtzan_reggae_reggae.00024.wav,p4,trim start,1460,29.28,True,True,False,False,,0.9999933838844299,25.649200277247814,0,True,,,2.94
+gtzan_reggae_reggae.00024.wav,p4,10 s excerpt,1460,29.28,True,True,False,False,False,0.9999983906745911,12.311973313834281,0,True,,False,0.45
+gtzan_reggae_reggae.00024.wav,p4,5 s excerpt,1460,29.28,True,True,False,False,False,0.9999998807907104,6.513060230839224,0,True,,False,0.21
+gtzan_reggae_reggae.00024.wav,p4,3 s excerpt,1460,29.28,True,False,False,True,False,0.9999998807907104,3.2775013835711673,0,True,,False,0.16
+gtzan_reggae_reggae.00024.wav,p4,speed 1%,1460,29.28,True,True,False,False,False,0.9998990893363953,24.49568639826957,0,True,,False,43.51
+gtzan_reggae_reggae.00024.wav,p4,speed 5%,1460,29.28,True,True,False,False,False,0.9999833703041077,24.920258944557993,0,True,,False,33.93
+gtzan_reggae_reggae.00024.wav,p4,speed 10%,1460,29.28,True,True,False,False,False,0.999991774559021,25.056482115495843,0,True,,False,51.26
+gtzan_reggae_reggae.00024.wav,p4,speed 2% + 10 s excerpt,1460,29.28,False,False,False,False,,0.004088728688657284,,,,,,12.9
+gtzan_reggae_reggae.00024.wav,p4,averaging x0.5,1460,29.28,True,True,False,False,,0.9999211430549622,25.252503329148027,0,True,,,2.01
+gtzan_reggae_reggae.00024.wav,p4,averaging x1,1460,29.28,True,True,False,False,,0.9988029599189758,24.932360850732163,4,True,,,2.16
+gtzan_reggae_reggae.00024.wav,p4,averaging x2,1460,29.28,True,True,False,False,,0.9993983507156372,23.47705389584548,4,True,,,2.14
+gtzan_rock_rock.00082.wav,v3,no attack,17356,26.62,True,True,False,False,False,0.9871490001678467,,,,,False,2.25
+gtzan_rock_rock.00082.wav,v3,mp3 128 kbps,17356,26.62,True,True,False,False,False,0.9872680306434631,,,,,False,2.18
+gtzan_rock_rock.00082.wav,v3,mp3 64 kbps,17356,26.62,True,True,False,False,False,0.986343264579773,,,,,False,2.03
+gtzan_rock_rock.00082.wav,v3,trim start,17356,26.62,True,True,False,False,,0.9873690009117126,,,,,,3.05
+gtzan_rock_rock.00082.wav,v3,10 s excerpt,17356,26.62,True,True,False,False,False,0.9886465072631836,,,,,False,0.55
+gtzan_rock_rock.00082.wav,v3,5 s excerpt,17356,26.62,True,True,False,False,False,0.9928210973739624,,,,,False,0.22
+gtzan_rock_rock.00082.wav,v3,3 s excerpt,17356,26.62,True,True,False,False,False,0.9998223185539246,,,,,False,0.13
+gtzan_rock_rock.00082.wav,v3,speed 1%,17356,26.62,True,True,False,False,False,0.9815175533294678,,,,,False,21.2
+gtzan_rock_rock.00082.wav,v3,speed 5%,17356,26.62,True,True,False,False,False,0.9414913654327393,,,,,False,20.76
+gtzan_rock_rock.00082.wav,v3,speed 10%,17356,26.62,True,True,False,False,False,0.9779665470123291,,,,,False,25.88
+gtzan_rock_rock.00082.wav,v3,speed 2% + 10 s excerpt,17356,26.62,True,True,False,False,,0.9013654589653015,,,,,,4.82
+gtzan_rock_rock.00082.wav,v3,averaging x0.5,17356,26.62,False,False,False,False,,0.4001486599445343,,,,,,16.0
+gtzan_rock_rock.00082.wav,v3,averaging x1,17356,26.62,False,False,False,False,,0.06146189197897911,,,,,,19.21
+gtzan_rock_rock.00082.wav,v3,averaging x2,17356,26.62,True,False,True,False,,0.9371063113212585,,,,,,1.94
+gtzan_rock_rock.00082.wav,p4,no attack,1084,26.57,True,True,False,False,False,0.9916355609893799,23.015598141234687,0,True,,False,2.12
+gtzan_rock_rock.00082.wav,p4,mp3 128 kbps,1084,26.57,True,True,False,False,False,0.9915517568588257,22.93484318680786,0,True,,False,1.99
+gtzan_rock_rock.00082.wav,p4,mp3 64 kbps,1084,26.57,True,True,False,False,False,0.9886184334754944,23.099051321982344,0,True,,False,2.05
+gtzan_rock_rock.00082.wav,p4,trim start,1084,26.57,True,True,False,False,,0.9914455413818359,22.71261366050365,0,True,,,3.0
+gtzan_rock_rock.00082.wav,p4,10 s excerpt,1084,26.57,True,True,False,False,False,0.9992973804473877,11.269630503184871,0,True,,False,0.56
+gtzan_rock_rock.00082.wav,p4,5 s excerpt,1084,26.57,True,True,False,False,False,0.9994109869003296,6.249662049592422,0,True,,False,0.23
+gtzan_rock_rock.00082.wav,p4,3 s excerpt,1084,26.57,False,False,False,False,False,0.017582371830940247,,,,,False,0.18
+gtzan_rock_rock.00082.wav,p4,speed 1%,1084,26.57,True,True,False,False,False,0.9807740449905396,23.007763004698134,0,True,,False,46.8
+gtzan_rock_rock.00082.wav,p4,speed 5%,1084,26.57,True,True,False,False,False,0.9636296033859253,22.503517050150865,0,True,,False,40.15
+gtzan_rock_rock.00082.wav,p4,speed 10%,1084,26.57,True,True,False,False,False,0.8829482793807983,21.18810404193972,0,True,,False,50.39
+gtzan_rock_rock.00082.wav,p4,speed 2% + 10 s excerpt,1084,26.57,False,False,False,False,,0.007847340777516365,,,,,,15.24
+gtzan_rock_rock.00082.wav,p4,averaging x0.5,1084,26.57,True,True,False,False,,0.9559247493743896,22.900352668679517,0,True,,,2.28
+gtzan_rock_rock.00082.wav,p4,averaging x1,1084,26.57,True,True,False,False,,0.9128246307373047,22.692488237904502,2,True,,,1.89
+gtzan_rock_rock.00082.wav,p4,averaging x2,1084,26.57,True,True,False,False,,0.9847864508628845,21.25661832910988,4,True,,,2.11
+gtzan_reggae_reggae.00041.wav,v3,no attack,64036,29.42,True,True,False,False,False,0.9999858140945435,,,,,False,3.21
+gtzan_reggae_reggae.00041.wav,v3,mp3 128 kbps,64036,29.42,True,True,False,False,False,0.9999854564666748,,,,,False,3.17
+gtzan_reggae_reggae.00041.wav,v3,mp3 64 kbps,64036,29.42,True,True,False,False,False,0.9999834895133972,,,,,False,3.0
+gtzan_reggae_reggae.00041.wav,v3,trim start,64036,29.42,True,True,False,False,,0.99998539686203,,,,,,2.89
+gtzan_reggae_reggae.00041.wav,v3,10 s excerpt,64036,29.42,True,True,False,False,False,0.9999991655349731,,,,,False,0.51
+gtzan_reggae_reggae.00041.wav,v3,5 s excerpt,64036,29.42,True,True,False,False,False,0.999937891960144,,,,,False,0.27
+gtzan_reggae_reggae.00041.wav,v3,3 s excerpt,64036,29.42,True,True,False,False,False,0.9999939203262329,,,,,False,0.14
+gtzan_reggae_reggae.00041.wav,v3,speed 1%,64036,29.42,True,True,False,False,False,0.999964714050293,,,,,False,18.63
+gtzan_reggae_reggae.00041.wav,v3,speed 5%,64036,29.42,True,True,False,False,False,0.9999801516532898,,,,,False,19.43
+gtzan_reggae_reggae.00041.wav,v3,speed 10%,64036,29.42,True,True,False,False,False,0.9999822378158569,,,,,False,16.11
+gtzan_reggae_reggae.00041.wav,v3,speed 2% + 10 s excerpt,64036,29.42,True,True,False,False,,0.999998927116394,,,,,,5.16
+gtzan_reggae_reggae.00041.wav,v3,averaging x0.5,64036,29.42,True,True,False,False,,0.8103780746459961,,,,,,2.83
+gtzan_reggae_reggae.00041.wav,v3,averaging x1,64036,29.42,False,False,False,False,,0.0061541046015918255,,,,,,17.81
+gtzan_reggae_reggae.00041.wav,v3,averaging x2,64036,29.42,True,False,True,False,,0.9998614192008972,,,,,,3.08
+gtzan_reggae_reggae.00041.wav,p4,no attack,4002,29.33,True,True,False,False,False,0.9999902844429016,24.744000374296963,0,True,,False,2.86
+gtzan_reggae_reggae.00041.wav,p4,mp3 128 kbps,4002,29.33,True,True,False,False,False,0.9999901056289673,24.714152771455772,0,True,,False,3.08
+gtzan_reggae_reggae.00041.wav,p4,mp3 64 kbps,4002,29.33,True,True,False,False,False,0.999989926815033,24.726856067614154,0,True,,False,3.02
+gtzan_reggae_reggae.00041.wav,p4,trim start,4002,29.33,True,True,False,False,,0.9999903440475464,24.520119698767786,0,True,,,3.08
+gtzan_reggae_reggae.00041.wav,p4,10 s excerpt,4002,29.33,True,True,False,False,False,0.9999992847442627,12.478179257506994,0,True,,False,0.48
+gtzan_reggae_reggae.00041.wav,p4,5 s excerpt,4002,29.33,True,True,False,False,False,0.9999394416809082,6.342283680494191,0,True,,False,0.27
+gtzan_reggae_reggae.00041.wav,p4,3 s excerpt,4002,29.33,True,False,False,True,False,0.9999999403953552,3.463541918784619,0,True,,False,0.17
+gtzan_reggae_reggae.00041.wav,p4,speed 1%,4002,29.33,True,True,False,False,False,0.9999759197235107,24.78719338270494,0,True,,False,49.58
+gtzan_reggae_reggae.00041.wav,p4,speed 5%,4002,29.33,True,True,False,False,False,0.9999879598617554,24.78884110998182,0,True,,False,40.36
+gtzan_reggae_reggae.00041.wav,p4,speed 10%,4002,29.33,True,True,False,False,False,0.9999852776527405,24.72136697104625,0,True,,False,34.66
+gtzan_reggae_reggae.00041.wav,p4,speed 2% + 10 s excerpt,4002,29.33,True,True,False,False,,0.9999365210533142,11.956558331981155,0,True,,,13.45
+gtzan_reggae_reggae.00041.wav,p4,averaging x0.5,4002,29.33,True,True,False,False,,0.999963104724884,24.473375437056376,0,True,,,3.21
+gtzan_reggae_reggae.00041.wav,p4,averaging x1,4002,29.33,True,True,False,False,,0.9999265670776367,24.693278269471598,3,True,,,3.3
+gtzan_reggae_reggae.00041.wav,p4,averaging x2,4002,29.33,True,True,False,False,,0.9999788403511047,23.645281799028766,4,True,,,3.13
+gtzan_country_country.00034.wav,v3,no attack,2507,27.61,True,True,False,False,False,0.9997464418411255,,,,,False,2.1
+gtzan_country_country.00034.wav,v3,mp3 128 kbps,2507,27.61,True,True,False,False,False,0.9997435212135315,,,,,False,1.96
+gtzan_country_country.00034.wav,v3,mp3 64 kbps,2507,27.61,True,True,False,False,False,0.9997319579124451,,,,,False,1.76
+gtzan_country_country.00034.wav,v3,trim start,2507,27.61,True,True,False,False,,0.9997376799583435,,,,,,2.07
+gtzan_country_country.00034.wav,v3,10 s excerpt,2507,27.61,True,True,False,False,False,0.9999054670333862,,,,,False,0.5
+gtzan_country_country.00034.wav,v3,5 s excerpt,2507,27.61,True,True,False,False,False,0.999889612197876,,,,,False,0.23
+gtzan_country_country.00034.wav,v3,3 s excerpt,2507,27.61,True,True,False,False,False,0.9999898076057434,,,,,False,0.12
+gtzan_country_country.00034.wav,v3,speed 1%,2507,27.61,True,True,False,False,False,0.9839203953742981,,,,,False,15.3
+gtzan_country_country.00034.wav,v3,speed 5%,2507,27.61,True,True,False,False,False,0.9982281923294067,,,,,False,20.17
+gtzan_country_country.00034.wav,v3,speed 10%,2507,27.61,True,True,False,False,False,0.9997649788856506,,,,,False,18.43
+gtzan_country_country.00034.wav,v3,speed 2% + 10 s excerpt,2507,27.61,True,True,False,False,,0.9999803900718689,,,,,,3.67
+gtzan_country_country.00034.wav,v3,averaging x0.5,2507,27.61,True,True,False,False,,0.5974302887916565,,,,,,2.06
+gtzan_country_country.00034.wav,v3,averaging x1,2507,27.61,False,False,False,False,,0.018777450546622276,,,,,,13.38
+gtzan_country_country.00034.wav,v3,averaging x2,2507,27.61,True,False,True,False,,0.9961056113243103,,,,,,2.01
+gtzan_country_country.00034.wav,p4,no attack,156,27.57,True,True,False,False,False,0.9998648762702942,24.568228746132668,0,True,,False,2.02
+gtzan_country_country.00034.wav,p4,mp3 128 kbps,156,27.57,True,True,False,False,False,0.9998635649681091,24.479335532856943,0,True,,False,1.94
+gtzan_country_country.00034.wav,p4,mp3 64 kbps,156,27.57,True,True,False,False,False,0.9998576641082764,24.682992865967236,0,True,,False,1.89
+gtzan_country_country.00034.wav,p4,trim start,156,27.57,True,True,False,False,,0.9998602867126465,24.320502722903758,0,True,,,1.9
+gtzan_country_country.00034.wav,p4,10 s excerpt,156,27.57,True,True,False,False,False,0.999933660030365,11.658048843783913,0,True,,False,0.52
+gtzan_country_country.00034.wav,p4,5 s excerpt,156,27.57,True,True,False,False,False,0.9998866319656372,6.382415984649201,0,True,,False,0.21
+gtzan_country_country.00034.wav,p4,3 s excerpt,156,27.57,True,False,False,True,False,0.9999925494194031,3.1698301828672597,0,True,,False,0.17
+gtzan_country_country.00034.wav,p4,speed 1%,156,27.57,True,True,False,False,False,0.9986934065818787,24.610646987719353,0,True,,False,33.61
+gtzan_country_country.00034.wav,p4,speed 5%,156,27.57,True,True,False,False,False,0.9925104975700378,23.947320012467475,0,True,,False,35.94
+gtzan_country_country.00034.wav,p4,speed 10%,156,27.57,True,True,False,False,False,0.9998338222503662,24.60205643990533,0,True,,False,38.42
+gtzan_country_country.00034.wav,p4,speed 2% + 10 s excerpt,156,27.57,True,True,False,False,,0.9999521970748901,12.052553386688457,0,True,,,14.07
+gtzan_country_country.00034.wav,p4,averaging x0.5,156,27.57,True,True,False,False,,0.9989463090896606,24.570748231449304,0,True,,,1.95
+gtzan_country_country.00034.wav,p4,averaging x1,156,27.57,True,True,False,False,,0.9956115484237671,24.079571893143346,4,True,,,2.05
+gtzan_country_country.00034.wav,p4,averaging x2,156,27.57,True,True,False,False,,0.9995323419570923,22.322303806351886,4,True,,,2.21
+gtzan_blues_blues.00057.wav,v3,no attack,27504,28.08,True,True,False,False,False,0.9999409914016724,,,,,False,1.89
+gtzan_blues_blues.00057.wav,v3,mp3 128 kbps,27504,28.08,True,True,False,False,False,0.9999397993087769,,,,,False,2.1
+gtzan_blues_blues.00057.wav,v3,mp3 64 kbps,27504,28.08,True,True,False,False,False,0.9999411106109619,,,,,False,1.91
+gtzan_blues_blues.00057.wav,v3,trim start,27504,28.08,True,True,False,False,,0.99993896484375,,,,,,3.05
+gtzan_blues_blues.00057.wav,v3,10 s excerpt,27504,28.08,True,True,False,False,False,0.99993896484375,,,,,False,0.51
+gtzan_blues_blues.00057.wav,v3,5 s excerpt,27504,28.08,True,True,False,False,False,0.9999974966049194,,,,,False,0.23
+gtzan_blues_blues.00057.wav,v3,3 s excerpt,27504,28.08,True,True,False,False,False,0.9999887347221375,,,,,False,0.16
+gtzan_blues_blues.00057.wav,v3,speed 1%,27504,28.08,True,True,False,False,False,0.9999135732650757,,,,,False,17.57
+gtzan_blues_blues.00057.wav,v3,speed 5%,27504,28.08,True,True,False,False,False,0.9999134540557861,,,,,False,15.94
+gtzan_blues_blues.00057.wav,v3,speed 10%,27504,28.08,True,True,False,False,False,0.9999369382858276,,,,,False,16.84
+gtzan_blues_blues.00057.wav,v3,speed 2% + 10 s excerpt,27504,28.08,True,True,False,False,,0.9999276399612427,,,,,,6.37
+gtzan_blues_blues.00057.wav,v3,averaging x0.5,27504,28.08,True,True,False,False,,0.5908212065696716,,,,,,1.89
+gtzan_blues_blues.00057.wav,v3,averaging x1,27504,28.08,False,False,False,False,,0.08205456286668777,,,,,,12.41
+gtzan_blues_blues.00057.wav,v3,averaging x2,27504,28.08,True,False,True,False,,0.995051383972168,,,,,,1.97
+gtzan_blues_blues.00057.wav,p4,no attack,1719,28.03,True,True,False,False,False,0.9999322295188904,24.795050536641273,0,True,,False,1.92
+gtzan_blues_blues.00057.wav,p4,mp3 128 kbps,1719,28.03,True,True,False,False,False,0.9999337792396545,24.6752396869597,0,True,,False,2.03
+gtzan_blues_blues.00057.wav,p4,mp3 64 kbps,1719,28.03,True,True,False,False,False,0.9999307990074158,24.550314132484395,0,True,,False,1.98
+gtzan_blues_blues.00057.wav,p4,trim start,1719,28.03,True,True,False,False,,0.9999299049377441,23.84478687899725,0,True,,,3.1
+gtzan_blues_blues.00057.wav,p4,10 s excerpt,1719,28.03,True,True,False,False,False,0.9999929070472717,11.705675383087813,0,True,,False,0.58
+gtzan_blues_blues.00057.wav,p4,5 s excerpt,1719,28.03,True,True,False,False,False,0.9999788999557495,6.273878942889273,0,True,,False,0.23
+gtzan_blues_blues.00057.wav,p4,3 s excerpt,1719,28.03,True,False,False,True,False,0.9998832941055298,2.934846855570136,0,True,,False,0.18
+gtzan_blues_blues.00057.wav,p4,speed 1%,1719,28.03,True,True,False,False,False,0.9998776316642761,24.68816761438617,0,True,,False,42.23
+gtzan_blues_blues.00057.wav,p4,speed 5%,1719,28.03,True,True,False,False,False,0.9998779296875,24.708088535698938,0,True,,False,43.14
+gtzan_blues_blues.00057.wav,p4,speed 10%,1719,28.03,True,True,False,False,False,0.9999330043792725,24.602661979405436,0,True,,False,40.76
+gtzan_blues_blues.00057.wav,p4,speed 2% + 10 s excerpt,1719,28.03,False,False,False,False,,0.008127504028379917,,,,,,13.45
+gtzan_blues_blues.00057.wav,p4,averaging x0.5,1719,28.03,True,True,False,False,,0.9996327757835388,24.914287985727064,0,True,,,1.74
+gtzan_blues_blues.00057.wav,p4,averaging x1,1719,28.03,True,True,False,False,,0.9989396333694458,24.488623279641228,3,True,,,2.0
+gtzan_blues_blues.00057.wav,p4,averaging x2,1719,28.03,True,True,False,False,,0.9993681311607361,22.49619730273075,4,True,,,1.96
+gtzan_pop_pop.00094.wav,v3,no attack,3352,28.5,True,True,False,False,False,0.9996752142906189,,,,,False,2.95
+gtzan_pop_pop.00094.wav,v3,mp3 128 kbps,3352,28.5,True,True,False,False,False,0.9996755123138428,,,,,False,3.14
+gtzan_pop_pop.00094.wav,v3,mp3 64 kbps,3352,28.5,True,True,False,False,False,0.999625027179718,,,,,False,3.16
+gtzan_pop_pop.00094.wav,v3,trim start,3352,28.5,True,True,False,False,,0.9996867179870605,,,,,,3.13
+gtzan_pop_pop.00094.wav,v3,10 s excerpt,3352,28.5,True,True,False,False,False,0.9996306896209717,,,,,False,0.52
+gtzan_pop_pop.00094.wav,v3,5 s excerpt,3352,28.5,True,True,False,False,False,0.9990905523300171,,,,,False,0.27
+gtzan_pop_pop.00094.wav,v3,3 s excerpt,3352,28.5,True,True,False,False,False,0.9996258616447449,,,,,False,0.11
+gtzan_pop_pop.00094.wav,v3,speed 1%,3352,28.5,True,True,False,False,False,0.9990988373756409,,,,,False,17.4
+gtzan_pop_pop.00094.wav,v3,speed 5%,3352,28.5,True,True,False,False,False,0.9994733333587646,,,,,False,17.69
+gtzan_pop_pop.00094.wav,v3,speed 10%,3352,28.5,True,True,False,False,False,0.9962330460548401,,,,,False,12.85
+gtzan_pop_pop.00094.wav,v3,speed 2% + 10 s excerpt,3352,28.5,False,False,False,False,,0.03847188502550125,,,,,,3.98
+gtzan_pop_pop.00094.wav,v3,averaging x0.5,3352,28.5,False,False,False,False,,0.45701637864112854,,,,,,14.95
+gtzan_pop_pop.00094.wav,v3,averaging x1,3352,28.5,False,False,False,False,,0.04763060808181763,,,,,,15.08
+gtzan_pop_pop.00094.wav,v3,averaging x2,3352,28.5,True,False,True,False,,0.9915101528167725,,,,,,3.11
+gtzan_pop_pop.00094.wav,p4,no attack,209,28.63,True,True,False,False,False,0.9892721772193909,22.744115101788132,0,True,,False,3.01
+gtzan_pop_pop.00094.wav,p4,mp3 128 kbps,209,28.63,True,True,False,False,False,0.9896568059921265,22.671714516901627,0,True,,False,3.18
+gtzan_pop_pop.00094.wav,p4,mp3 64 kbps,209,28.63,True,True,False,False,False,0.9893810749053955,22.6887311582461,0,True,,False,3.01
+gtzan_pop_pop.00094.wav,p4,trim start,209,28.63,True,True,False,False,,0.9889301657676697,22.12064262918043,0,True,,,3.13
+gtzan_pop_pop.00094.wav,p4,10 s excerpt,209,28.63,True,True,False,False,False,0.9987818598747253,10.927345721975069,0,True,,False,0.48
+gtzan_pop_pop.00094.wav,p4,5 s excerpt,209,28.63,True,True,False,False,False,0.9990666508674622,6.260509732280898,0,True,,False,0.22
+gtzan_pop_pop.00094.wav,p4,3 s excerpt,209,28.63,True,False,False,True,False,0.999686062335968,3.1522305579161296,0,True,,False,0.14
+gtzan_pop_pop.00094.wav,p4,speed 1%,209,28.63,True,True,False,False,False,0.9887282848358154,22.556047305036643,0,True,,False,39.63
+gtzan_pop_pop.00094.wav,p4,speed 5%,209,28.63,True,True,False,False,False,0.9856005907058716,22.17737054392355,0,True,,False,35.11
+gtzan_pop_pop.00094.wav,p4,speed 10%,209,28.63,True,True,False,False,False,0.976547122001648,22.35169240275267,0,True,,False,30.72
+gtzan_pop_pop.00094.wav,p4,speed 2% + 10 s excerpt,209,28.63,False,False,False,False,,0.040879301726818085,,,,,,13.87
+gtzan_pop_pop.00094.wav,p4,averaging x0.5,209,28.63,True,True,False,False,,0.9723536372184753,22.620155471714597,0,True,,,3.01
+gtzan_pop_pop.00094.wav,p4,averaging x1,209,28.63,True,True,False,False,,0.9568644165992737,22.590252651802167,4,True,,,3.02
+gtzan_pop_pop.00094.wav,p4,averaging x2,209,28.63,True,True,False,False,,0.9717974066734314,20.966513076191294,4,True,,,2.91
+gtzan_pop_pop.00086.wav,v3,no attack,2659,28.03,True,True,False,False,False,0.9924743175506592,,,,,False,3.12
+gtzan_pop_pop.00086.wav,v3,mp3 128 kbps,2659,28.03,True,True,False,False,False,0.9915745854377747,,,,,False,2.73
+gtzan_pop_pop.00086.wav,v3,mp3 64 kbps,2659,28.03,True,True,False,False,False,0.9918156266212463,,,,,False,2.98
+gtzan_pop_pop.00086.wav,v3,trim start,2659,28.03,True,True,False,False,,0.9922922849655151,,,,,,2.04
+gtzan_pop_pop.00086.wav,v3,10 s excerpt,2659,28.03,True,True,False,False,False,0.9763920307159424,,,,,False,0.56
+gtzan_pop_pop.00086.wav,v3,5 s excerpt,2659,28.03,True,True,False,False,False,0.9994080662727356,,,,,False,0.24
+gtzan_pop_pop.00086.wav,v3,3 s excerpt,2659,28.03,True,True,False,False,False,0.999457597732544,,,,,False,0.14
+gtzan_pop_pop.00086.wav,v3,speed 1%,2659,28.03,True,True,False,False,False,0.9906055331230164,,,,,False,19.36
+gtzan_pop_pop.00086.wav,v3,speed 5%,2659,28.03,True,True,False,False,False,0.9830453395843506,,,,,False,20.01
+gtzan_pop_pop.00086.wav,v3,speed 10%,2659,28.03,True,True,False,False,False,0.9923909306526184,,,,,False,21.36
+gtzan_pop_pop.00086.wav,v3,speed 2% + 10 s excerpt,2659,28.03,True,True,False,False,,0.997528612613678,,,,,,5.84
+gtzan_pop_pop.00086.wav,v3,averaging x0.5,2659,28.03,False,False,False,False,,0.4208855926990509,,,,,,16.86
+gtzan_pop_pop.00086.wav,v3,averaging x1,2659,28.03,False,False,False,False,,0.05730478838086128,,,,,,14.74
+gtzan_pop_pop.00086.wav,v3,averaging x2,2659,28.03,True,False,True,False,,0.9652059078216553,,,,,,2.82
+gtzan_pop_pop.00086.wav,p4,no attack,166,27.99,True,True,False,False,False,0.997069239616394,23.89477213326128,0,True,,False,2.77
+gtzan_pop_pop.00086.wav,p4,mp3 128 kbps,166,27.99,True,True,False,False,False,0.9969725012779236,23.935978040112627,0,True,,False,3.12
+gtzan_pop_pop.00086.wav,p4,mp3 64 kbps,166,27.99,True,True,False,False,False,0.995923638343811,24.105680375729982,0,True,,False,2.82
+gtzan_pop_pop.00086.wav,p4,trim start,166,27.99,True,True,False,False,,0.9969733953475952,23.509804788977736,0,True,,,1.89
+gtzan_pop_pop.00086.wav,p4,10 s excerpt,166,27.99,True,True,False,False,False,0.99262535572052,11.162542415659068,0,True,,False,0.47
+gtzan_pop_pop.00086.wav,p4,5 s excerpt,166,27.99,True,True,False,False,False,0.9961841106414795,5.9301294825443005,0,True,,False,0.31
+gtzan_pop_pop.00086.wav,p4,3 s excerpt,166,27.99,True,False,False,True,False,0.9986300468444824,3.3441097298195896,0,True,,False,0.14
+gtzan_pop_pop.00086.wav,p4,speed 1%,166,27.99,False,False,False,False,False,0.024111846461892128,,,,,False,39.78
+gtzan_pop_pop.00086.wav,p4,speed 5%,166,27.99,False,False,False,False,False,0.04235060513019562,,,,,False,45.37
+gtzan_pop_pop.00086.wav,p4,speed 10%,166,27.99,True,True,False,False,False,0.9813534021377563,23.1891148336705,0,True,,False,39.1
+gtzan_pop_pop.00086.wav,p4,speed 2% + 10 s excerpt,166,27.99,False,False,False,False,,0.005162636749446392,,,,,,10.81
+gtzan_pop_pop.00086.wav,p4,averaging x0.5,166,27.99,True,True,False,False,,0.9889100193977356,23.87477636454136,0,True,,,2.44
+gtzan_pop_pop.00086.wav,p4,averaging x1,166,27.99,True,True,False,False,,0.9741554856300354,23.65439483494298,2,True,,,2.38
+gtzan_pop_pop.00086.wav,p4,averaging x2,166,27.99,True,True,False,False,,0.9834465384483337,22.484573087916097,4,True,,,2.3
+gtzan_reggae_reggae.00063.wav,v3,no attack,60634,29.21,True,True,False,False,False,0.9760055541992188,,,,,False,2.82
+gtzan_reggae_reggae.00063.wav,v3,mp3 128 kbps,60634,29.21,True,True,False,False,False,0.9759838581085205,,,,,False,2.89
+gtzan_reggae_reggae.00063.wav,v3,mp3 64 kbps,60634,29.21,True,True,False,False,False,0.973891019821167,,,,,False,2.86
+gtzan_reggae_reggae.00063.wav,v3,trim start,60634,29.21,True,True,False,False,,0.9751781821250916,,,,,,2.98
+gtzan_reggae_reggae.00063.wav,v3,10 s excerpt,60634,29.21,True,True,False,False,False,0.9591051936149597,,,,,False,0.57
+gtzan_reggae_reggae.00063.wav,v3,5 s excerpt,60634,29.21,True,True,False,False,False,0.9998048543930054,,,,,False,0.29
+gtzan_reggae_reggae.00063.wav,v3,3 s excerpt,60634,29.21,True,True,False,False,False,0.9999889135360718,,,,,False,0.13
+gtzan_reggae_reggae.00063.wav,v3,speed 1%,60634,29.21,True,True,False,False,False,0.9492941498756409,,,,,False,22.02
+gtzan_reggae_reggae.00063.wav,v3,speed 5%,60634,29.21,True,True,False,False,False,0.9415996670722961,,,,,False,20.55
+gtzan_reggae_reggae.00063.wav,v3,speed 10%,60634,29.21,True,True,False,False,False,0.9592751860618591,,,,,False,22.85
+gtzan_reggae_reggae.00063.wav,v3,speed 2% + 10 s excerpt,60634,29.21,True,True,False,False,,0.9860197901725769,,,,,,5.61
+gtzan_reggae_reggae.00063.wav,v3,averaging x0.5,60634,29.21,False,False,False,False,,0.439410537481308,,,,,,17.96
+gtzan_reggae_reggae.00063.wav,v3,averaging x1,60634,29.21,False,False,False,False,,0.007393414620310068,,,,,,20.43
+gtzan_reggae_reggae.00063.wav,v3,averaging x2,60634,29.21,True,False,True,False,,0.965017557144165,,,,,,3.1
+gtzan_reggae_reggae.00063.wav,p4,no attack,3789,29.15,True,True,False,False,False,0.9976200461387634,24.423126650965173,0,True,,False,2.82
+gtzan_reggae_reggae.00063.wav,p4,mp3 128 kbps,3789,29.15,True,True,False,False,False,0.9975395798683167,24.3359512948594,0,True,,False,2.92
+gtzan_reggae_reggae.00063.wav,p4,mp3 64 kbps,3789,29.15,True,True,False,False,False,0.9975820183753967,24.488410213022483,0,True,,False,2.71
+gtzan_reggae_reggae.00063.wav,p4,trim start,3789,29.15,True,True,False,False,,0.997538149356842,23.981080276040597,0,True,,,3.04
+gtzan_reggae_reggae.00063.wav,p4,10 s excerpt,3789,29.15,True,True,False,False,False,0.9997809529304504,11.58164822133614,0,True,,False,0.41
+gtzan_reggae_reggae.00063.wav,p4,5 s excerpt,3789,29.15,True,True,False,False,False,0.9999759197235107,6.278200002800272,0,True,,False,0.23
+gtzan_reggae_reggae.00063.wav,p4,3 s excerpt,3789,29.15,True,False,False,True,False,0.9999650120735168,3.1023538764044343,0,True,,False,0.19
+gtzan_reggae_reggae.00063.wav,p4,speed 1%,3789,29.15,True,True,False,False,False,0.9970777034759521,23.90198493453435,0,True,,False,41.29
+gtzan_reggae_reggae.00063.wav,p4,speed 5%,3789,29.15,True,True,False,False,False,0.9956985712051392,23.684145782598712,0,True,,False,47.64
+gtzan_reggae_reggae.00063.wav,p4,speed 10%,3789,29.15,True,True,False,False,False,0.9979317784309387,24.313213483780764,0,True,,False,42.14
+gtzan_reggae_reggae.00063.wav,p4,speed 2% + 10 s excerpt,3789,29.15,False,False,False,False,,0.015285508707165718,,,,,,7.72
+gtzan_reggae_reggae.00063.wav,p4,averaging x0.5,3789,29.15,True,True,False,False,,0.9897064566612244,24.479243450546825,0,True,,,1.93
+gtzan_reggae_reggae.00063.wav,p4,averaging x1,3789,29.15,True,True,False,False,,0.9801694750785828,24.404510310339926,4,True,,,1.86
+gtzan_reggae_reggae.00063.wav,p4,averaging x2,3789,29.15,True,True,False,False,,0.9899091720581055,22.75759354687033,4,True,,,1.94
+gtzan_disco_disco.00032.wav,v3,no attack,40431,28.47,True,True,False,False,False,0.9997163414955139,,,,,False,1.85
+gtzan_disco_disco.00032.wav,v3,mp3 128 kbps,40431,28.47,True,True,False,False,False,0.9997104406356812,,,,,False,1.89
+gtzan_disco_disco.00032.wav,v3,mp3 64 kbps,40431,28.47,True,True,False,False,False,0.9996536374092102,,,,,False,1.9
+gtzan_disco_disco.00032.wav,v3,trim start,40431,28.47,True,True,False,False,,0.999706506729126,,,,,,1.72
+gtzan_disco_disco.00032.wav,v3,10 s excerpt,40431,28.47,True,True,False,False,False,0.9995778203010559,,,,,False,0.53
+gtzan_disco_disco.00032.wav,v3,5 s excerpt,40431,28.47,True,True,False,False,False,0.9998847246170044,,,,,False,0.22
+gtzan_disco_disco.00032.wav,v3,3 s excerpt,40431,28.47,True,True,False,False,False,0.9992856979370117,,,,,False,0.12
+gtzan_disco_disco.00032.wav,v3,speed 1%,40431,28.47,True,True,False,False,False,0.9900845885276794,,,,,False,13.12
+gtzan_disco_disco.00032.wav,v3,speed 5%,40431,28.47,True,True,False,False,False,0.9991306662559509,,,,,False,18.84
+gtzan_disco_disco.00032.wav,v3,speed 10%,40431,28.47,True,True,False,False,False,0.9997603893280029,,,,,False,17.81
+gtzan_disco_disco.00032.wav,v3,speed 2% + 10 s excerpt,40431,28.47,True,True,False,False,,0.9999065399169922,,,,,,4.44
+gtzan_disco_disco.00032.wav,v3,averaging x0.5,40431,28.47,True,True,False,False,,0.5352291464805603,,,,,,1.9
+gtzan_disco_disco.00032.wav,v3,averaging x1,40431,28.47,False,False,False,False,,0.0242442786693573,,,,,,13.55
+gtzan_disco_disco.00032.wav,v3,averaging x2,40431,28.47,True,False,True,False,,0.9940977692604065,,,,,,1.81
+gtzan_disco_disco.00032.wav,p4,no attack,2526,28.46,True,True,False,False,False,0.9986015558242798,24.52510993032511,0,True,,False,1.79
+gtzan_disco_disco.00032.wav,p4,mp3 128 kbps,2526,28.46,True,True,False,False,False,0.998576819896698,24.5609850897111,0,True,,False,1.99
+gtzan_disco_disco.00032.wav,p4,mp3 64 kbps,2526,28.46,True,True,False,False,False,0.9987567663192749,24.531153389825644,0,True,,False,1.85
+gtzan_disco_disco.00032.wav,p4,trim start,2526,28.46,True,True,False,False,,0.9985533356666565,23.437251608355357,0,True,,,1.87
+gtzan_disco_disco.00032.wav,p4,10 s excerpt,2526,28.46,True,True,False,False,False,0.9999191761016846,11.814405978063363,0,True,,False,0.49
+gtzan_disco_disco.00032.wav,p4,5 s excerpt,2526,28.46,True,True,False,False,False,0.9997720122337341,6.501252904216444,0,True,,False,0.22
+gtzan_disco_disco.00032.wav,p4,3 s excerpt,2526,28.46,True,False,False,True,False,0.9997687339782715,3.009727878812831,0,False,,False,0.11
+gtzan_disco_disco.00032.wav,p4,speed 1%,2526,28.46,True,True,False,False,False,0.9905244708061218,23.758411750669197,0,True,,False,31.84
+gtzan_disco_disco.00032.wav,p4,speed 5%,2526,28.46,True,True,False,False,False,0.9967332482337952,24.08070472176487,0,True,,False,36.3
+gtzan_disco_disco.00032.wav,p4,speed 10%,2526,28.46,True,True,False,False,False,0.998690664768219,24.621968672577808,0,True,,False,37.51
+gtzan_disco_disco.00032.wav,p4,speed 2% + 10 s excerpt,2526,28.46,False,False,False,False,,0.015232955105602741,,,,,,12.91
+gtzan_disco_disco.00032.wav,p4,averaging x0.5,2526,28.46,True,True,False,False,,0.9941316843032837,24.181000051991425,0,True,,,1.92
+gtzan_disco_disco.00032.wav,p4,averaging x1,2526,28.46,True,True,False,False,,0.9887147545814514,23.323728962039073,4,True,,,2.0
+gtzan_disco_disco.00032.wav,p4,averaging x2,2526,28.46,True,True,False,False,,0.9925048351287842,22.37447711775487,4,True,,,2.14

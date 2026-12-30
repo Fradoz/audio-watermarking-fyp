@@ -1,0 +1,24 @@
+model: epoch 12 | key id: 6c596dad | clean validation songs: 150
+
+  10/150 songs done (7.4 min)
+  20/150 songs done (13.7 min)
+  30/150 songs done (18.9 min)
+  40/150 songs done (25.2 min)
+  50/150 songs done (30.0 min)
+  60/150 songs done (35.1 min)
+  70/150 songs done (40.3 min)
+  80/150 songs done (45.9 min)
+  90/150 songs done (50.7 min)
+  100/150 songs done (55.2 min)
+  110/150 songs done (60.2 min)
+  120/150 songs done (65.6 min)
+  130/150 songs done (70.2 min)
+  140/150 songs done (75.6 min)
+  150/150 songs done (79.7 min)
+full song {'songs': 150, 'false_alarms': 0, 'max_presence': 0.1, 'max_sync_peak_z': 5.77, 'max_speed_peak_z': 6.24, 'mean_seconds': 24.48}
+10 s excerpt {'songs': 150, 'false_alarms': 0, 'max_presence': 0.18, 'max_sync_peak_z': 6.27, 'max_speed_peak_z': 6.62, 'mean_seconds': 8.53}
+5 s excerpt {'songs': 150, 'false_alarms': 0, 'max_presence': 0.18, 'max_sync_peak_z': 7.03, 'max_speed_peak_z': 8.89, 'mean_seconds': 4.55}
+3 s excerpt {'songs': 150, 'false_alarms': 0, 'max_presence': 0.31, 'max_sync_peak_z': 8.2, 'max_speed_peak_z': None, 'mean_seconds': 0.42}
+speed changed by 5% {'songs': 150, 'false_alarms': 0, 'max_presence': 0.1, 'max_sync_peak_z': 5.53, 'max_speed_peak_z': 6.18, 'mean_seconds': 24.96}
+
+saved results/false_alarm_test.json and results/false_alarm_test.csv

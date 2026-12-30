@@ -1,0 +1,27 @@
+{
+  "wav (no codec)": {
+    "songs": 150,
+    "exact_id": 150,
+    "mean_bit_error_rate": 0.0
+  },
+  "mp3 128 kbps": {
+    "songs": 150,
+    "exact_id": 150,
+    "mean_bit_error_rate": 0.0
+  },
+  "mp3 64 kbps": {
+    "songs": 150,
+    "exact_id": 150,
+    "mean_bit_error_rate": 0.0
+  },
+  "aac 128 kbps": {
+    "songs": 150,
+    "exact_id": 150,
+    "mean_bit_error_rate": 0.0
+  },
+  "10 s excerpt (random start, wav)": {
+    "songs": 150,
+    "exact_id": 0,
+    "mean_bit_error_rate": 0.4779
+  }
+}

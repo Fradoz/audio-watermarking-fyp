@@ -1,0 +1,7 @@
+﻿model: epoch 12 | key id: 6c596dad | test songs: 150
+
+  10/150 songs done (38.4 min)
+  20/150 songs done (68.5 min)
+  30/150 songs done (98.0 min)
+  40/150 songs done (139.9 min)
+  50/150 songs done (172.6 min)

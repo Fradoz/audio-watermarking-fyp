@@ -1,0 +1,38 @@
+1/20 songs  729 s
+2/20 songs  782 s
+3/20 songs  782 s
+4/20 songs  806 s
+5/20 songs  862 s
+6/20 songs  862 s
+7/20 songs  1245 s
+8/20 songs  1402 s
+9/20 songs  1402 s
+10/20 songs  1559 s
+11/20 songs  1599 s
+12/20 songs  1636 s
+13/20 songs  1898 s
+14/20 songs  2017 s
+15/20 songs  2017 s
+16/20 songs  2291 s
+17/20 songs  2291 s
+18/20 songs  2330 s
+19/20 songs  2434 s
+20/20 songs  2468 s
+
+scenario                                      p4
+                           exact/wrong/noID/miss
+no attack                      20/0/0/0      
+mp3 128 kbps                   20/0/0/0      
+mp3 64 kbps                    20/0/0/0      
+trim start                     20/0/0/0      
+10 s excerpt                   20/0/0/0      
+5 s excerpt                    20/0/0/0      
+3 s excerpt                    15/4/0/1      
+speed 1%                       19/0/0/1      
+speed 5%                       19/0/0/1      
+speed 10%                      19/0/0/1      
+speed 2% + 10 s excerpt         7/0/0/13      
+averaging x0.5                 20/0/0/0      
+averaging x1                   20/0/0/0      
+averaging x2                   20/0/0/0      
+p4: false alarms 0/180, mean SNR 28.97 dB

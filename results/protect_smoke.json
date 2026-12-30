@@ -1,0 +1,428 @@
+{
+ "v3": {
+  "no attack": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "mp3 128 kbps": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "mp3 64 kbps": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "trim start": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.79
+  },
+  "10 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "5 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "3 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "speed 1%": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "speed 5%": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "speed 10%": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.79
+  },
+  "speed 2% + 10 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.79
+  },
+  "averaging x0.5": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.79
+  },
+  "averaging x1": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.79
+  },
+  "averaging x2": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 2,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.79
+  }
+ },
+ "p2": {
+  "no attack": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "mp3 128 kbps": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "mp3 64 kbps": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "trim start": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.8
+  },
+  "10 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "5 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "3 s excerpt": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 2,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "speed 1%": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "speed 5%": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "speed 10%": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.8
+  },
+  "speed 2% + 10 s excerpt": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.8
+  },
+  "averaging x0.5": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.8
+  },
+  "averaging x1": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 2,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.8
+  },
+  "averaging x2": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 2,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.8
+  }
+ },
+ "p4": {
+  "no attack": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "mp3 128 kbps": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "mp3 64 kbps": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "trim start": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.81
+  },
+  "10 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "5 s excerpt": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "3 s excerpt": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 2,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "speed 1%": {
+   "n": 2,
+   "exact": 1,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "speed 5%": {
+   "n": 2,
+   "exact": 1,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "speed 10%": {
+   "n": 2,
+   "exact": 1,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 1,
+   "fa": 0,
+   "fa_n": 2,
+   "snr": 28.81
+  },
+  "speed 2% + 10 s excerpt": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 2,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.81
+  },
+  "averaging x0.5": {
+   "n": 2,
+   "exact": 2,
+   "wrong": 0,
+   "no_id": 0,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.81
+  },
+  "averaging x1": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 2,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.81
+  },
+  "averaging x2": {
+   "n": 2,
+   "exact": 0,
+   "wrong": 0,
+   "no_id": 2,
+   "missed": 0,
+   "fa": 0,
+   "fa_n": 0,
+   "snr": 28.81
+  }
+ }
+}

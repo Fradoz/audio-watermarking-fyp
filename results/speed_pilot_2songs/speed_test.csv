@@ -1,0 +1,33 @@
+file,scenario,group,owner_id,speed,found_speed,speed_error_pct,found,exact_id,wrong_id,found_no_search,exact_id_no_search,clean_false_alarm,clean_tested,attack_snr_db,seconds
+gtzan_jazz_jazz.00051.wav,speed 0.05%,speed,56226,0.9995,0.9995012079969042,0.00012,True,True,False,False,False,False,True,,13.27
+gtzan_jazz_jazz.00051.wav,speed 0.1%,speed,56226,1.001,1.001001962002247,0.0002,True,True,False,False,False,False,True,,12.01
+gtzan_jazz_jazz.00051.wav,speed 0.5%,speed,56226,1.005,1.0050001004036226,1e-05,True,True,False,False,False,False,True,,11.68
+gtzan_jazz_jazz.00051.wav,speed 1%,speed,56226,0.99,0.9899999481737558,1e-05,True,True,False,False,False,False,True,,12.44
+gtzan_jazz_jazz.00051.wav,speed 2%,speed,56226,1.02,1.01999975180342,2e-05,True,True,False,False,False,False,True,,11.47
+gtzan_jazz_jazz.00051.wav,speed 5%,speed,56226,0.95,0.9499995679538497,5e-05,True,True,False,False,False,False,True,,10.75
+gtzan_jazz_jazz.00051.wav,speed 10%,speed,56226,1.1,1.1000005930052286,5e-05,True,True,False,False,False,False,True,,11.25
+gtzan_jazz_jazz.00051.wav,speed 14%,speed,56226,0.86,0.860000355217538,4e-05,True,True,False,False,False,False,True,,14.18
+gtzan_jazz_jazz.00051.wav,speed 2% + 10 s excerpt,combined,56226,0.98,0.9799992277179999,8e-05,True,True,False,False,False,False,True,,3.25
+gtzan_jazz_jazz.00051.wav,speed 2% + 5 s excerpt,combined,56226,0.98,0.980005230245305,0.00053,True,True,False,False,False,False,True,,1.53
+gtzan_jazz_jazz.00051.wav,speed 2% + MP3 128 kbps,combined,56226,0.98,0.9800000852173987,1e-05,True,True,False,False,False,False,True,,12.64
+gtzan_jazz_jazz.00051.wav,tempo only +2%,limit,56226,,,,False,False,False,False,False,,False,,9.03
+gtzan_jazz_jazz.00051.wav,pitch only +1 semitone,limit,56226,,,,False,False,False,False,False,,False,,8.84
+gtzan_jazz_jazz.00051.wav,averaging attack x0.5,attack,56226,,,,True,True,False,True,True,,False,22.0,1.38
+gtzan_jazz_jazz.00051.wav,averaging attack x1,attack,56226,,,,False,False,False,False,False,,False,16.0,8.21
+gtzan_jazz_jazz.00051.wav,averaging attack x2,attack,56226,,,,True,False,True,True,False,,False,10.0,1.32
+gtzan_rock_rock.00074.wav,speed 0.05%,speed,7684,0.9995,0.9995012079969042,0.00012,True,True,False,False,False,False,True,,11.95
+gtzan_rock_rock.00074.wav,speed 0.1%,speed,7684,0.999,0.9990019561659147,0.0002,True,True,False,False,False,False,True,,13.67
+gtzan_rock_rock.00074.wav,speed 0.5%,speed,7684,1.005,1.0050001004036226,1e-05,True,True,False,False,False,False,True,,12.14
+gtzan_rock_rock.00074.wav,speed 1%,speed,7684,0.99,0.9899999481737558,1e-05,True,True,False,False,False,False,True,,12.37
+gtzan_rock_rock.00074.wav,speed 2%,speed,7684,1.02,1.01999975180342,2e-05,True,True,False,False,False,False,True,,12.91
+gtzan_rock_rock.00074.wav,speed 5%,speed,7684,1.05,1.050000336595726,3e-05,True,True,False,False,False,False,True,,11.4
+gtzan_rock_rock.00074.wav,speed 10%,speed,7684,1.1,1.0999999831258769,0.0,True,True,False,False,False,False,True,,12.3
+gtzan_rock_rock.00074.wav,speed 14%,speed,7684,0.86,0.8599997774049488,3e-05,True,True,False,False,False,False,True,,16.44
+gtzan_rock_rock.00074.wav,speed 2% + 10 s excerpt,combined,7684,0.98,0.9799992277179999,8e-05,True,True,False,False,False,False,True,,3.06
+gtzan_rock_rock.00074.wav,speed 2% + 5 s excerpt,combined,7684,0.98,,,False,False,False,False,False,False,True,,1.62
+gtzan_rock_rock.00074.wav,speed 2% + MP3 128 kbps,combined,7684,0.98,0.9800000852173987,1e-05,True,True,False,False,False,False,True,,11.87
+gtzan_rock_rock.00074.wav,tempo only +2%,limit,7684,,,,False,False,False,False,False,,False,,11.14
+gtzan_rock_rock.00074.wav,pitch only +1 semitone,limit,7684,,,,False,False,False,False,False,,False,,9.14
+gtzan_rock_rock.00074.wav,averaging attack x0.5,attack,7684,,,,True,True,False,True,True,,False,23.2,1.15
+gtzan_rock_rock.00074.wav,averaging attack x1,attack,7684,,,,False,False,False,False,False,,False,17.1,7.69
+gtzan_rock_rock.00074.wav,averaging attack x2,attack,7684,,,,True,False,True,True,False,,False,11.1,1.09

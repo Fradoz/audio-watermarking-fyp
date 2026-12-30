@@ -1,0 +1,182 @@
+{
+  "model_epoch": 12,
+  "key_id": "6c596dad",
+  "summary": {
+    "speed 0.05%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 12.61,
+      "median_speed_error_pct": 0.00012,
+      "mean_attack_snr_db": null
+    },
+    "speed 0.1%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 12.84,
+      "median_speed_error_pct": 0.0002,
+      "mean_attack_snr_db": null
+    },
+    "speed 0.5%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 11.91,
+      "median_speed_error_pct": 1e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 1%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 12.405,
+      "median_speed_error_pct": 1e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 2%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 12.190000000000001,
+      "median_speed_error_pct": 2e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 5%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 11.075,
+      "median_speed_error_pct": 4e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 10%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 11.775,
+      "median_speed_error_pct": 2.5e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 14%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 15.31,
+      "median_speed_error_pct": 3.5000000000000004e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 2% + 10 s excerpt": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 3.1550000000000002,
+      "median_speed_error_pct": 8e-05,
+      "mean_attack_snr_db": null
+    },
+    "speed 2% + 5 s excerpt": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 0.5,
+      "detection_rate": 0.5,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 1.5750000000000002,
+      "median_speed_error_pct": 0.00053,
+      "mean_attack_snr_db": null
+    },
+    "speed 2% + MP3 128 kbps": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "mean_seconds": 12.254999999999999,
+      "median_speed_error_pct": 1e-05,
+      "mean_attack_snr_db": null
+    },
+    "tempo only +2%": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 0.0,
+      "detection_rate": 0.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": null,
+      "mean_seconds": 10.085,
+      "median_speed_error_pct": null,
+      "mean_attack_snr_db": null
+    },
+    "pitch only +1 semitone": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 0.0,
+      "detection_rate": 0.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": null,
+      "mean_seconds": 8.99,
+      "median_speed_error_pct": null,
+      "mean_attack_snr_db": null
+    },
+    "averaging attack x0.5": {
+      "songs": 2,
+      "exact_id_rate_without_search": 1.0,
+      "exact_id_rate": 1.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": null,
+      "mean_seconds": 1.265,
+      "median_speed_error_pct": null,
+      "mean_attack_snr_db": 22.6
+    },
+    "averaging attack x1": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 0.0,
+      "detection_rate": 0.0,
+      "wrong_id_rate": 0.0,
+      "false_alarm_rate": null,
+      "mean_seconds": 7.950000000000001,
+      "median_speed_error_pct": null,
+      "mean_attack_snr_db": 16.55
+    },
+    "averaging attack x2": {
+      "songs": 2,
+      "exact_id_rate_without_search": 0.0,
+      "exact_id_rate": 0.0,
+      "detection_rate": 1.0,
+      "wrong_id_rate": 1.0,
+      "false_alarm_rate": null,
+      "mean_seconds": 1.205,
+      "median_speed_error_pct": null,
+      "mean_attack_snr_db": 10.55
+    }
+  }
+}

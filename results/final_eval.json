@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "ber": 0.01875,
+    "detect_rate": 0.99375,
+    "clean_reject_rate": 0.990625,
+    "snr": 28.668922424316406,
+    "loss": 0.0976596161723137
+  },
+  "gaussian_noise": {
+    "ber": 0.0220703125,
+    "detect_rate": 0.990625,
+    "clean_reject_rate": 1.0,
+    "snr": 28.654298400878908,
+    "loss": 0.10026924461126327
+  },
+  "lowpass_filter": {
+    "ber": 0.019140625,
+    "detect_rate": 1.0,
+    "clean_reject_rate": 0.99375,
+    "snr": 28.876281356811525,
+    "loss": 0.09509115666151047
+  },
+  "volume_change": {
+    "ber": 0.0162109375,
+    "detect_rate": 0.996875,
+    "clean_reject_rate": 0.996875,
+    "snr": 28.798276519775392,
+    "loss": 0.08175427988171577
+  },
+  "mp3_approx": {
+    "ber": 0.01796875,
+    "detect_rate": 0.996875,
+    "clean_reject_rate": 0.9875,
+    "snr": 28.69563980102539,
+    "loss": 0.09721503406763077
+  },
+  "time_stretch": {
+    "ber": 0.4962890625,
+    "detect_rate": 0.009375,
+    "clean_reject_rate": 0.996875,
+    "snr": 28.831898880004882,
+    "loss": 7.0524951934814455
+  },
+  "pitch_shift": {
+    "ber": 0.4884765625,
+    "detect_rate": 0.003125,
+    "clean_reject_rate": 0.990625,
+    "snr": 28.801510620117188,
+    "loss": 7.181929588317871
+  },
+  "rerecording_sim": {
+    "ber": 0.0251953125,
+    "detect_rate": 0.996875,
+    "clean_reject_rate": 0.9875,
+    "snr": 28.752255630493163,
+    "loss": 0.12119669914245605
+  }
+}

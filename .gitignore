@@ -1,0 +1,36 @@
+# SECRET: never upload the watermark key
+*.key
+audioseal.key
+
+# big data and tools
+data/
+gtzan-dataset-music-genre-classification/
+gtzan-dataset-music-genre-classification.zip
+ffmpeg-*/
+transfer/
+*.zip
+
+# reports, slides, personal documents (submit these on VLE, not GitHub)
+FYP_REPORT_*
+FYP_Presentation_*
+FYP_Poster_*
+FYP2_Declaration_*
+for_supervisor/
+presentation/
+study_notes/
+technical_paper/
+user_study/
+references/
+
+# python and test audio
+__pycache__/
+*.pyc
+*.wav
+.venv/
+
+# editor and tool settings
+.claude/
+
+# demo audio comes from GTZAN music clips, and a personal literature note
+demo_files/
+Literature_Review_*
